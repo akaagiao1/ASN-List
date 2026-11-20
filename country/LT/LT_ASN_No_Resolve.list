@@ -1,6 +1,6 @@
 # LT 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:48:36
-# ASN: 191
+# 最后更新： CST 2026-11-21 07:01:22
+# ASN: 193
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2847,no-resolve
@@ -62,6 +62,7 @@ IP-ASN,44613,no-resolve
 IP-ASN,44771,no-resolve
 IP-ASN,47205,no-resolve
 IP-ASN,47341,no-resolve
+IP-ASN,47583,no-resolve
 IP-ASN,47609,no-resolve
 IP-ASN,47929,no-resolve
 IP-ASN,49287,no-resolve
@@ -126,6 +127,7 @@ IP-ASN,204315,no-resolve
 IP-ASN,204390,no-resolve
 IP-ASN,204746,no-resolve
 IP-ASN,204770,no-resolve
+IP-ASN,204915,no-resolve
 IP-ASN,204967,no-resolve
 IP-ASN,205659,no-resolve
 IP-ASN,205676,no-resolve

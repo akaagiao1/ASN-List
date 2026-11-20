@@ -1,6 +1,6 @@
 # GB 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:47:48
-# ASN: 2279
+# 最后更新： CST 2026-11-21 06:59:50
+# ASN: 2273
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,7,no-resolve
@@ -19,6 +19,7 @@ IP-ASN,3223,no-resolve
 IP-ASN,3232,no-resolve
 IP-ASN,3252,no-resolve
 IP-ASN,3300,no-resolve
+IP-ASN,4445,no-resolve
 IP-ASN,4455,no-resolve
 IP-ASN,5089,no-resolve
 IP-ASN,5378,no-resolve
@@ -382,7 +383,6 @@ IP-ASN,34979,no-resolve
 IP-ASN,35071,no-resolve
 IP-ASN,35106,no-resolve
 IP-ASN,35180,no-resolve
-IP-ASN,35196,no-resolve
 IP-ASN,35200,no-resolve
 IP-ASN,35228,no-resolve
 IP-ASN,35241,no-resolve
@@ -1240,7 +1240,6 @@ IP-ASN,200371,no-resolve
 IP-ASN,200416,no-resolve
 IP-ASN,200418,no-resolve
 IP-ASN,200425,no-resolve
-IP-ASN,200455,no-resolve
 IP-ASN,200468,no-resolve
 IP-ASN,200473,no-resolve
 IP-ASN,200493,no-resolve
@@ -1263,7 +1262,6 @@ IP-ASN,200700,no-resolve
 IP-ASN,200707,no-resolve
 IP-ASN,200708,no-resolve
 IP-ASN,200709,no-resolve
-IP-ASN,200740,no-resolve
 IP-ASN,200751,no-resolve
 IP-ASN,200754,no-resolve
 IP-ASN,200758,no-resolve
@@ -1474,7 +1472,6 @@ IP-ASN,204097,no-resolve
 IP-ASN,204103,no-resolve
 IP-ASN,204116,no-resolve
 IP-ASN,204139,no-resolve
-IP-ASN,204154,no-resolve
 IP-ASN,204167,no-resolve
 IP-ASN,204193,no-resolve
 IP-ASN,204204,no-resolve
@@ -1493,7 +1490,6 @@ IP-ASN,204293,no-resolve
 IP-ASN,204318,no-resolve
 IP-ASN,204321,no-resolve
 IP-ASN,204322,no-resolve
-IP-ASN,204339,no-resolve
 IP-ASN,204340,no-resolve
 IP-ASN,204345,no-resolve
 IP-ASN,204375,no-resolve
@@ -1991,7 +1987,6 @@ IP-ASN,212446,no-resolve
 IP-ASN,212459,no-resolve
 IP-ASN,212465,no-resolve
 IP-ASN,212469,no-resolve
-IP-ASN,212483,no-resolve
 IP-ASN,212486,no-resolve
 IP-ASN,212512,no-resolve
 IP-ASN,212551,no-resolve
@@ -2044,7 +2039,6 @@ IP-ASN,213451,no-resolve
 IP-ASN,213460,no-resolve
 IP-ASN,213482,no-resolve
 IP-ASN,213493,no-resolve
-IP-ASN,213495,no-resolve
 IP-ASN,213507,no-resolve
 IP-ASN,213513,no-resolve
 IP-ASN,213515,no-resolve
@@ -2112,7 +2106,6 @@ IP-ASN,214314,no-resolve
 IP-ASN,214315,no-resolve
 IP-ASN,214323,no-resolve
 IP-ASN,214347,no-resolve
-IP-ASN,214351,no-resolve
 IP-ASN,214409,no-resolve
 IP-ASN,214420,no-resolve
 IP-ASN,214424,no-resolve
@@ -2251,6 +2244,7 @@ IP-ASN,219040,no-resolve
 IP-ASN,219064,no-resolve
 IP-ASN,219070,no-resolve
 IP-ASN,219094,no-resolve
+IP-ASN,219095,no-resolve
 IP-ASN,219113,no-resolve
 IP-ASN,219115,no-resolve
 IP-ASN,219127,no-resolve

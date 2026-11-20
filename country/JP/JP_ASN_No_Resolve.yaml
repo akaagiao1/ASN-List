@@ -1,6 +1,6 @@
 # JP 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:48:21
-# ASN: 753
+# 最后更新： CST 2026-11-21 07:00:29
+# ASN: 754
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -743,6 +743,7 @@ payload:
   - IP-ASN,153929,no-resolve
   - IP-ASN,199436,no-resolve
   - IP-ASN,199767,no-resolve
+  - IP-ASN,200455,no-resolve
   - IP-ASN,201345,no-resolve
   - IP-ASN,211121,no-resolve
   - IP-ASN,211252,no-resolve

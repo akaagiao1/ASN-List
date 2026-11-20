@@ -1,5 +1,5 @@
 # RU 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:47:30
+# 最后更新： CST 2026-11-21 06:59:32
 # ASN: 5019
 # 由 Kwisma 制作，保留所有权利。
 
@@ -3258,6 +3258,7 @@ IP-ASN,64450,no-resolve
 IP-ASN,64461,no-resolve
 IP-ASN,64469,no-resolve
 IP-ASN,64492,no-resolve
+IP-ASN,196629,no-resolve
 IP-ASN,196638,no-resolve
 IP-ASN,196641,no-resolve
 IP-ASN,196648,no-resolve
@@ -4996,7 +4997,6 @@ IP-ASN,219021,no-resolve
 IP-ASN,219058,no-resolve
 IP-ASN,219061,no-resolve
 IP-ASN,219081,no-resolve
-IP-ASN,219095,no-resolve
 IP-ASN,219123,no-resolve
 IP-ASN,219137,no-resolve
 IP-ASN,219147,no-resolve

@@ -1,6 +1,6 @@
 # CY 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:48:38
-# ASN: 140
+# 最后更新： CST 2026-11-21 07:01:41
+# ASN: 138
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3268,no-resolve
@@ -31,7 +31,6 @@ IP-ASN,43779,no-resolve
 IP-ASN,44364,no-resolve
 IP-ASN,44550,no-resolve
 IP-ASN,44559,no-resolve
-IP-ASN,47583,no-resolve
 IP-ASN,47760,no-resolve
 IP-ASN,48285,no-resolve
 IP-ASN,48623,no-resolve
@@ -96,7 +95,6 @@ IP-ASN,204057,no-resolve
 IP-ASN,204343,no-resolve
 IP-ASN,204453,no-resolve
 IP-ASN,204775,no-resolve
-IP-ASN,204915,no-resolve
 IP-ASN,204995,no-resolve
 IP-ASN,205186,no-resolve
 IP-ASN,205362,no-resolve

@@ -1,6 +1,6 @@
 # IR 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:48:28
-# ASN: 603
+# 最后更新： CST 2026-11-21 07:00:39
+# ASN: 604
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -232,6 +232,7 @@ payload:
   - IP-ASN,57755,no-resolve
   - IP-ASN,57816,no-resolve
   - IP-ASN,57831,no-resolve
+  - IP-ASN,57935,no-resolve
   - IP-ASN,57986,no-resolve
   - IP-ASN,58053,no-resolve
   - IP-ASN,58080,no-resolve

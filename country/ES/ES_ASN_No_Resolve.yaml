@@ -1,6 +1,6 @@
 # ES 的 ASN 信息
-# 最后更新： CST 2026-11-15 04:48:19
-# ASN: 964
+# 最后更新： CST 2026-11-21 07:00:25
+# ASN: 968
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -146,6 +146,7 @@ payload:
   - IP-ASN,35153,no-resolve
   - IP-ASN,35167,no-resolve
   - IP-ASN,35171,no-resolve
+  - IP-ASN,35196,no-resolve
   - IP-ASN,35264,no-resolve
   - IP-ASN,35394,no-resolve
   - IP-ASN,35454,no-resolve
@@ -458,6 +459,7 @@ payload:
   - IP-ASN,200669,no-resolve
   - IP-ASN,200695,no-resolve
   - IP-ASN,200738,no-resolve
+  - IP-ASN,200740,no-resolve
   - IP-ASN,200773,no-resolve
   - IP-ASN,200793,no-resolve
   - IP-ASN,200810,no-resolve
@@ -576,12 +578,14 @@ payload:
   - IP-ASN,204062,no-resolve
   - IP-ASN,204133,no-resolve
   - IP-ASN,204134,no-resolve
+  - IP-ASN,204154,no-resolve
   - IP-ASN,204175,no-resolve
   - IP-ASN,204189,no-resolve
   - IP-ASN,204234,no-resolve
   - IP-ASN,204248,no-resolve
   - IP-ASN,204286,no-resolve
   - IP-ASN,204303,no-resolve
+  - IP-ASN,204339,no-resolve
   - IP-ASN,204369,no-resolve
   - IP-ASN,204396,no-resolve
   - IP-ASN,204488,no-resolve

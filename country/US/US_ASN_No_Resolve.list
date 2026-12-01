@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-11-21 06:27:28
-# ASN: 19152
+# 最后更新： CST 2026-12-01 14:20:14
+# ASN: 19150
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1,no-resolve
@@ -11313,7 +11313,6 @@ IP-ASN,47244,no-resolve
 IP-ASN,47272,no-resolve
 IP-ASN,47393,no-resolve
 IP-ASN,47553,no-resolve
-IP-ASN,47657,no-resolve
 IP-ASN,47754,no-resolve
 IP-ASN,47778,no-resolve
 IP-ASN,47869,no-resolve
@@ -13381,7 +13380,6 @@ IP-ASN,202540,no-resolve
 IP-ASN,202623,no-resolve
 IP-ASN,202639,no-resolve
 IP-ASN,202756,no-resolve
-IP-ASN,202894,no-resolve
 IP-ASN,202902,no-resolve
 IP-ASN,202934,no-resolve
 IP-ASN,203023,no-resolve

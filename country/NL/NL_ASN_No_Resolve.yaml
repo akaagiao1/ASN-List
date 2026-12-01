@@ -1,6 +1,6 @@
 # NL 的 ASN 信息
-# 最后更新： CST 2026-11-21 07:00:20
-# ASN: 1121
+# 最后更新： CST 2026-12-01 14:59:13
+# ASN: 1119
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -120,7 +120,6 @@ payload:
   - IP-ASN,20953,no-resolve
   - IP-ASN,20965,no-resolve
   - IP-ASN,20969,no-resolve
-  - IP-ASN,21139,no-resolve
   - IP-ASN,21162,no-resolve
   - IP-ASN,21221,no-resolve
   - IP-ASN,21286,no-resolve
@@ -143,7 +142,6 @@ payload:
   - IP-ASN,25049,no-resolve
   - IP-ASN,25151,no-resolve
   - IP-ASN,25152,no-resolve
-  - IP-ASN,25181,no-resolve
   - IP-ASN,25182,no-resolve
   - IP-ASN,25222,no-resolve
   - IP-ASN,25288,no-resolve

@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-11-21 06:27:28
-# ASN: 19152
+# 最后更新： CST 2026-12-01 14:20:14
+# ASN: 19150
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -11314,7 +11314,6 @@ payload:
   - IP-ASN,47272
   - IP-ASN,47393
   - IP-ASN,47553
-  - IP-ASN,47657
   - IP-ASN,47754
   - IP-ASN,47778
   - IP-ASN,47869
@@ -13382,7 +13381,6 @@ payload:
   - IP-ASN,202623
   - IP-ASN,202639
   - IP-ASN,202756
-  - IP-ASN,202894
   - IP-ASN,202902
   - IP-ASN,202934
   - IP-ASN,203023

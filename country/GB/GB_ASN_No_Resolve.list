@@ -1,6 +1,6 @@
 # GB 的 ASN 信息
-# 最后更新： CST 2026-11-21 06:59:50
-# ASN: 2273
+# 最后更新： CST 2026-12-01 14:58:43
+# ASN: 2277
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,7,no-resolve
@@ -179,6 +179,7 @@ IP-ASN,20976,no-resolve
 IP-ASN,21054,no-resolve
 IP-ASN,21077,no-resolve
 IP-ASN,21130,no-resolve
+IP-ASN,21139,no-resolve
 IP-ASN,21160,no-resolve
 IP-ASN,21188,no-resolve
 IP-ASN,21218,no-resolve
@@ -223,6 +224,7 @@ IP-ASN,25108,no-resolve
 IP-ASN,25135,no-resolve
 IP-ASN,25160,no-resolve
 IP-ASN,25180,no-resolve
+IP-ASN,25181,no-resolve
 IP-ASN,25310,no-resolve
 IP-ASN,25335,no-resolve
 IP-ASN,25343,no-resolve
@@ -1130,6 +1132,7 @@ IP-ASN,198426,no-resolve
 IP-ASN,198440,no-resolve
 IP-ASN,198466,no-resolve
 IP-ASN,198472,no-resolve
+IP-ASN,198538,no-resolve
 IP-ASN,198550,no-resolve
 IP-ASN,198554,no-resolve
 IP-ASN,198557,no-resolve
@@ -1887,6 +1890,7 @@ IP-ASN,210757,no-resolve
 IP-ASN,210767,no-resolve
 IP-ASN,210805,no-resolve
 IP-ASN,210809,no-resolve
+IP-ASN,210812,no-resolve
 IP-ASN,210814,no-resolve
 IP-ASN,210874,no-resolve
 IP-ASN,210892,no-resolve

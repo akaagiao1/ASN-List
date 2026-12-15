@@ -1,6 +1,6 @@
 # DK 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:21
-# ASN: 346
+# 最后更新： CST 2026-12-15 21:00:58
+# ASN: 357
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,692,no-resolve
@@ -58,6 +58,7 @@ IP-ASN,39500,no-resolve
 IP-ASN,39590,no-resolve
 IP-ASN,39642,no-resolve
 IP-ASN,39839,no-resolve
+IP-ASN,39880,no-resolve
 IP-ASN,41014,no-resolve
 IP-ASN,41016,no-resolve
 IP-ASN,41076,no-resolve
@@ -146,6 +147,7 @@ IP-ASN,59979,no-resolve
 IP-ASN,60111,no-resolve
 IP-ASN,60153,no-resolve
 IP-ASN,60751,no-resolve
+IP-ASN,60876,no-resolve
 IP-ASN,60958,no-resolve
 IP-ASN,61032,no-resolve
 IP-ASN,61128,no-resolve
@@ -161,6 +163,7 @@ IP-ASN,62324,no-resolve
 IP-ASN,196827,no-resolve
 IP-ASN,196976,no-resolve
 IP-ASN,196997,no-resolve
+IP-ASN,197123,no-resolve
 IP-ASN,197190,no-resolve
 IP-ASN,197288,no-resolve
 IP-ASN,197301,no-resolve
@@ -186,6 +189,7 @@ IP-ASN,198794,no-resolve
 IP-ASN,198901,no-resolve
 IP-ASN,198903,no-resolve
 IP-ASN,198944,no-resolve
+IP-ASN,199135,no-resolve
 IP-ASN,199175,no-resolve
 IP-ASN,199289,no-resolve
 IP-ASN,199374,no-resolve
@@ -208,6 +212,7 @@ IP-ASN,201505,no-resolve
 IP-ASN,201595,no-resolve
 IP-ASN,201697,no-resolve
 IP-ASN,201889,no-resolve
+IP-ASN,201911,no-resolve
 IP-ASN,201912,no-resolve
 IP-ASN,201926,no-resolve
 IP-ASN,201960,no-resolve
@@ -215,11 +220,13 @@ IP-ASN,202119,no-resolve
 IP-ASN,202361,no-resolve
 IP-ASN,202377,no-resolve
 IP-ASN,202567,no-resolve
+IP-ASN,202816,no-resolve
 IP-ASN,202892,no-resolve
 IP-ASN,202914,no-resolve
 IP-ASN,203042,no-resolve
 IP-ASN,203243,no-resolve
 IP-ASN,203288,no-resolve
+IP-ASN,203570,no-resolve
 IP-ASN,203581,no-resolve
 IP-ASN,203595,no-resolve
 IP-ASN,203644,no-resolve
@@ -248,6 +255,7 @@ IP-ASN,205235,no-resolve
 IP-ASN,205280,no-resolve
 IP-ASN,205452,no-resolve
 IP-ASN,205510,no-resolve
+IP-ASN,205662,no-resolve
 IP-ASN,205721,no-resolve
 IP-ASN,205760,no-resolve
 IP-ASN,205793,no-resolve
@@ -269,6 +277,7 @@ IP-ASN,206920,no-resolve
 IP-ASN,206941,no-resolve
 IP-ASN,207017,no-resolve
 IP-ASN,207035,no-resolve
+IP-ASN,207199,no-resolve
 IP-ASN,207316,no-resolve
 IP-ASN,207355,no-resolve
 IP-ASN,207533,no-resolve
@@ -346,6 +355,8 @@ IP-ASN,216298,no-resolve
 IP-ASN,216313,no-resolve
 IP-ASN,216393,no-resolve
 IP-ASN,216433,no-resolve
+IP-ASN,218707,no-resolve
+IP-ASN,218723,no-resolve
 IP-ASN,219039,no-resolve
 IP-ASN,219271,no-resolve
 IP-ASN,219546,no-resolve

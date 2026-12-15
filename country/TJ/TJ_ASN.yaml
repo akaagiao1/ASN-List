@@ -1,6 +1,6 @@
 # TJ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:32
-# ASN: 37
+# 最后更新： CST 2026-12-15 21:01:06
+# ASN: 41
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -29,8 +29,10 @@ payload:
   - IP-ASN,204106
   - IP-ASN,205507
   - IP-ASN,206107
+  - IP-ASN,206691
   - IP-ASN,208536
   - IP-ASN,208592
+  - IP-ASN,208885
   - IP-ASN,210053
   - IP-ASN,211203
   - IP-ASN,213631
@@ -39,5 +41,7 @@ payload:
   - IP-ASN,215095
   - IP-ASN,215533
   - IP-ASN,215814
+  - IP-ASN,217944
+  - IP-ASN,218604
   - IP-ASN,219136
   - IP-ASN,219388

@@ -1,6 +1,6 @@
 # HN 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:29
-# ASN: 99
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 103
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,7727,no-resolve
@@ -81,6 +81,7 @@ IP-ASN,269960,no-resolve
 IP-ASN,269973,no-resolve
 IP-ASN,271781,no-resolve
 IP-ASN,271971,no-resolve
+IP-ASN,271981,no-resolve
 IP-ASN,272009,no-resolve
 IP-ASN,272056,no-resolve
 IP-ASN,272825,no-resolve
@@ -91,14 +92,17 @@ IP-ASN,273160,no-resolve
 IP-ASN,273189,no-resolve
 IP-ASN,273887,no-resolve
 IP-ASN,273916,no-resolve
+IP-ASN,273919,no-resolve
 IP-ASN,273972,no-resolve
 IP-ASN,273980,no-resolve
 IP-ASN,274023,no-resolve
+IP-ASN,274067,no-resolve
 IP-ASN,274074,no-resolve
 IP-ASN,274085,no-resolve
 IP-ASN,274112,no-resolve
 IP-ASN,274120,no-resolve
 IP-ASN,274125,no-resolve
+IP-ASN,274189,no-resolve
 IP-ASN,274235,no-resolve
 IP-ASN,274240,no-resolve
 IP-ASN,274857,no-resolve

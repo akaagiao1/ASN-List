@@ -1,6 +1,6 @@
 # NZ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:18
-# ASN: 430
+# 最后更新： CST 2026-12-15 21:00:55
+# ASN: 438
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,681,no-resolve
@@ -197,6 +197,7 @@ IP-ASN,132255,no-resolve
 IP-ASN,132264,no-resolve
 IP-ASN,132268,no-resolve
 IP-ASN,132284,no-resolve
+IP-ASN,132305,no-resolve
 IP-ASN,132347,no-resolve
 IP-ASN,132409,no-resolve
 IP-ASN,132449,no-resolve
@@ -238,6 +239,7 @@ IP-ASN,133370,no-resolve
 IP-ASN,133393,no-resolve
 IP-ASN,133396,no-resolve
 IP-ASN,133399,no-resolve
+IP-ASN,133427,no-resolve
 IP-ASN,133451,no-resolve
 IP-ASN,133455,no-resolve
 IP-ASN,133499,no-resolve
@@ -303,6 +305,7 @@ IP-ASN,135626,no-resolve
 IP-ASN,135642,no-resolve
 IP-ASN,135889,no-resolve
 IP-ASN,136015,no-resolve
+IP-ASN,136137,no-resolve
 IP-ASN,136157,no-resolve
 IP-ASN,136269,no-resolve
 IP-ASN,136409,no-resolve
@@ -341,6 +344,7 @@ IP-ASN,138355,no-resolve
 IP-ASN,138360,no-resolve
 IP-ASN,138398,no-resolve
 IP-ASN,138399,no-resolve
+IP-ASN,138465,no-resolve
 IP-ASN,138943,no-resolve
 IP-ASN,138973,no-resolve
 IP-ASN,138976,no-resolve
@@ -377,10 +381,12 @@ IP-ASN,140851,no-resolve
 IP-ASN,140869,no-resolve
 IP-ASN,140870,no-resolve
 IP-ASN,140874,no-resolve
+IP-ASN,141040,no-resolve
 IP-ASN,141183,no-resolve
 IP-ASN,141186,no-resolve
 IP-ASN,141226,no-resolve
 IP-ASN,141228,no-resolve
+IP-ASN,141382,no-resolve
 IP-ASN,141413,no-resolve
 IP-ASN,141693,no-resolve
 IP-ASN,141769,no-resolve
@@ -429,6 +435,8 @@ IP-ASN,153850,no-resolve
 IP-ASN,154275,no-resolve
 IP-ASN,154620,no-resolve
 IP-ASN,154643,no-resolve
+IP-ASN,154796,no-resolve
+IP-ASN,198501,no-resolve
 IP-ASN,199243,no-resolve
 IP-ASN,199334,no-resolve
 IP-ASN,201517,no-resolve

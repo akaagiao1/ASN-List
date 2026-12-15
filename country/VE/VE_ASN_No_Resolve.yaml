@@ -1,6 +1,6 @@
 # VE 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:25
-# ASN: 210
+# 最后更新： CST 2026-12-15 21:01:02
+# ASN: 222
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -28,6 +28,7 @@ payload:
   - IP-ASN,27862,no-resolve
   - IP-ASN,27872,no-resolve
   - IP-ASN,27889,no-resolve
+  - IP-ASN,27890,no-resolve
   - IP-ASN,27892,no-resolve
   - IP-ASN,27893,no-resolve
   - IP-ASN,27957,no-resolve
@@ -166,6 +167,7 @@ payload:
   - IP-ASN,273208,no-resolve
   - IP-ASN,273837,no-resolve
   - IP-ASN,273843,no-resolve
+  - IP-ASN,273857,no-resolve
   - IP-ASN,273870,no-resolve
   - IP-ASN,273872,no-resolve
   - IP-ASN,273874,no-resolve
@@ -197,20 +199,30 @@ payload:
   - IP-ASN,274251,no-resolve
   - IP-ASN,274255,no-resolve
   - IP-ASN,274280,no-resolve
+  - IP-ASN,274286,no-resolve
   - IP-ASN,274288,no-resolve
   - IP-ASN,274314,no-resolve
   - IP-ASN,274319,no-resolve
   - IP-ASN,274321,no-resolve
   - IP-ASN,274331,no-resolve
+  - IP-ASN,274845,no-resolve
   - IP-ASN,274849,no-resolve
   - IP-ASN,274874,no-resolve
   - IP-ASN,274886,no-resolve
   - IP-ASN,274892,no-resolve
+  - IP-ASN,274910,no-resolve
   - IP-ASN,274930,no-resolve
   - IP-ASN,274956,no-resolve
   - IP-ASN,274960,no-resolve
   - IP-ASN,274973,no-resolve
   - IP-ASN,274974,no-resolve
   - IP-ASN,274988,no-resolve
+  - IP-ASN,274997,no-resolve
   - IP-ASN,274999,no-resolve
   - IP-ASN,275004,no-resolve
+  - IP-ASN,275046,no-resolve
+  - IP-ASN,275061,no-resolve
+  - IP-ASN,275068,no-resolve
+  - IP-ASN,275077,no-resolve
+  - IP-ASN,275092,no-resolve
+  - IP-ASN,275097,no-resolve

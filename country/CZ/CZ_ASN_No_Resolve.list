@@ -1,6 +1,6 @@
 # CZ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:19
-# ASN: 607
+# 最后更新： CST 2026-12-15 21:00:56
+# ASN: 616
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2118,no-resolve
@@ -320,6 +320,7 @@ IP-ASN,197875,no-resolve
 IP-ASN,197879,no-resolve
 IP-ASN,197895,no-resolve
 IP-ASN,197920,no-resolve
+IP-ASN,197939,no-resolve
 IP-ASN,198002,no-resolve
 IP-ASN,198031,no-resolve
 IP-ASN,198101,no-resolve
@@ -373,6 +374,7 @@ IP-ASN,200871,no-resolve
 IP-ASN,200874,no-resolve
 IP-ASN,200918,no-resolve
 IP-ASN,200985,no-resolve
+IP-ASN,201049,no-resolve
 IP-ASN,201116,no-resolve
 IP-ASN,201163,no-resolve
 IP-ASN,201263,no-resolve
@@ -561,6 +563,7 @@ IP-ASN,211137,no-resolve
 IP-ASN,211248,no-resolve
 IP-ASN,211274,no-resolve
 IP-ASN,211334,no-resolve
+IP-ASN,211445,no-resolve
 IP-ASN,211594,no-resolve
 IP-ASN,211693,no-resolve
 IP-ASN,211700,no-resolve
@@ -569,6 +572,7 @@ IP-ASN,211774,no-resolve
 IP-ASN,211816,no-resolve
 IP-ASN,212138,no-resolve
 IP-ASN,212224,no-resolve
+IP-ASN,212234,no-resolve
 IP-ASN,212315,no-resolve
 IP-ASN,212362,no-resolve
 IP-ASN,212453,no-resolve
@@ -608,5 +612,10 @@ IP-ASN,216006,no-resolve
 IP-ASN,216021,no-resolve
 IP-ASN,216339,no-resolve
 IP-ASN,216450,no-resolve
+IP-ASN,217857,no-resolve
+IP-ASN,218102,no-resolve
+IP-ASN,218484,no-resolve
+IP-ASN,218589,no-resolve
+IP-ASN,218913,no-resolve
 IP-ASN,219015,no-resolve
 IP-ASN,219440,no-resolve

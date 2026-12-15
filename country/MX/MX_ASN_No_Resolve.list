@@ -1,6 +1,6 @@
 # MX 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:18
-# ASN: 545
+# 最后更新： CST 2026-12-15 21:00:55
+# ASN: 575
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,278,no-resolve
@@ -230,6 +230,7 @@ IP-ASN,28557,no-resolve
 IP-ASN,28561,no-resolve
 IP-ASN,28563,no-resolve
 IP-ASN,28564,no-resolve
+IP-ASN,28569,no-resolve
 IP-ASN,40345,no-resolve
 IP-ASN,139235,no-resolve
 IP-ASN,209245,no-resolve
@@ -447,8 +448,10 @@ IP-ASN,272325,no-resolve
 IP-ASN,272329,no-resolve
 IP-ASN,272330,no-resolve
 IP-ASN,272334,no-resolve
+IP-ASN,272335,no-resolve
 IP-ASN,272336,no-resolve
 IP-ASN,272337,no-resolve
+IP-ASN,272338,no-resolve
 IP-ASN,272339,no-resolve
 IP-ASN,272344,no-resolve
 IP-ASN,272345,no-resolve
@@ -457,6 +460,7 @@ IP-ASN,272349,no-resolve
 IP-ASN,272352,no-resolve
 IP-ASN,272355,no-resolve
 IP-ASN,272358,no-resolve
+IP-ASN,272361,no-resolve
 IP-ASN,272362,no-resolve
 IP-ASN,272363,no-resolve
 IP-ASN,272365,no-resolve
@@ -491,6 +495,7 @@ IP-ASN,273251,no-resolve
 IP-ASN,273253,no-resolve
 IP-ASN,273254,no-resolve
 IP-ASN,273255,no-resolve
+IP-ASN,273257,no-resolve
 IP-ASN,273258,no-resolve
 IP-ASN,273259,no-resolve
 IP-ASN,273261,no-resolve
@@ -503,6 +508,7 @@ IP-ASN,273267,no-resolve
 IP-ASN,273269,no-resolve
 IP-ASN,273270,no-resolve
 IP-ASN,273271,no-resolve
+IP-ASN,273272,no-resolve
 IP-ASN,273273,no-resolve
 IP-ASN,273274,no-resolve
 IP-ASN,273276,no-resolve
@@ -516,8 +522,10 @@ IP-ASN,273284,no-resolve
 IP-ASN,273285,no-resolve
 IP-ASN,273286,no-resolve
 IP-ASN,273287,no-resolve
+IP-ASN,273289,no-resolve
 IP-ASN,273295,no-resolve
 IP-ASN,273296,no-resolve
+IP-ASN,273297,no-resolve
 IP-ASN,273298,no-resolve
 IP-ASN,273299,no-resolve
 IP-ASN,273300,no-resolve
@@ -535,16 +543,38 @@ IP-ASN,274403,no-resolve
 IP-ASN,274404,no-resolve
 IP-ASN,274406,no-resolve
 IP-ASN,274409,no-resolve
+IP-ASN,274410,no-resolve
 IP-ASN,274411,no-resolve
 IP-ASN,274413,no-resolve
 IP-ASN,274414,no-resolve
 IP-ASN,274415,no-resolve
 IP-ASN,274418,no-resolve
+IP-ASN,274419,no-resolve
+IP-ASN,274421,no-resolve
 IP-ASN,274422,no-resolve
 IP-ASN,274423,no-resolve
 IP-ASN,274424,no-resolve
+IP-ASN,274426,no-resolve
+IP-ASN,274427,no-resolve
 IP-ASN,274428,no-resolve
+IP-ASN,274429,no-resolve
+IP-ASN,274432,no-resolve
 IP-ASN,274434,no-resolve
+IP-ASN,274438,no-resolve
 IP-ASN,274439,no-resolve
+IP-ASN,274440,no-resolve
+IP-ASN,274441,no-resolve
+IP-ASN,274442,no-resolve
+IP-ASN,274443,no-resolve
+IP-ASN,274444,no-resolve
 IP-ASN,274446,no-resolve
+IP-ASN,274451,no-resolve
 IP-ASN,274452,no-resolve
+IP-ASN,274455,no-resolve
+IP-ASN,274456,no-resolve
+IP-ASN,274458,no-resolve
+IP-ASN,275550,no-resolve
+IP-ASN,275552,no-resolve
+IP-ASN,275554,no-resolve
+IP-ASN,275559,no-resolve
+IP-ASN,275565,no-resolve

@@ -1,6 +1,6 @@
 # KR 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:10
-# ASN: 884
+# 最后更新： CST 2026-12-15 21:00:48
+# ASN: 901
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1237,no-resolve
@@ -120,6 +120,7 @@ IP-ASN,9683,no-resolve
 IP-ASN,9684,no-resolve
 IP-ASN,9685,no-resolve
 IP-ASN,9686,no-resolve
+IP-ASN,9687,no-resolve
 IP-ASN,9688,no-resolve
 IP-ASN,9689,no-resolve
 IP-ASN,9690,no-resolve
@@ -211,6 +212,7 @@ IP-ASN,9957,no-resolve
 IP-ASN,9958,no-resolve
 IP-ASN,9959,no-resolve
 IP-ASN,9960,no-resolve
+IP-ASN,9961,no-resolve
 IP-ASN,9962,no-resolve
 IP-ASN,9966,no-resolve
 IP-ASN,9967,no-resolve
@@ -693,6 +695,7 @@ IP-ASN,55591,no-resolve
 IP-ASN,55592,no-resolve
 IP-ASN,55593,no-resolve
 IP-ASN,55594,no-resolve
+IP-ASN,55595,no-resolve
 IP-ASN,55596,no-resolve
 IP-ASN,55597,no-resolve
 IP-ASN,55598,no-resolve
@@ -760,6 +763,7 @@ IP-ASN,131827,no-resolve
 IP-ASN,131828,no-resolve
 IP-ASN,131829,no-resolve
 IP-ASN,131830,no-resolve
+IP-ASN,131831,no-resolve
 IP-ASN,131833,no-resolve
 IP-ASN,131834,no-resolve
 IP-ASN,131835,no-resolve
@@ -842,7 +846,11 @@ IP-ASN,152231,no-resolve
 IP-ASN,152232,no-resolve
 IP-ASN,152233,no-resolve
 IP-ASN,152234,no-resolve
+IP-ASN,152269,no-resolve
+IP-ASN,152271,no-resolve
+IP-ASN,152274,no-resolve
 IP-ASN,152275,no-resolve
+IP-ASN,152276,no-resolve
 IP-ASN,152277,no-resolve
 IP-ASN,152280,no-resolve
 IP-ASN,152281,no-resolve
@@ -860,6 +868,7 @@ IP-ASN,152293,no-resolve
 IP-ASN,152294,no-resolve
 IP-ASN,152295,no-resolve
 IP-ASN,152671,no-resolve
+IP-ASN,152878,no-resolve
 IP-ASN,153589,no-resolve
 IP-ASN,153782,no-resolve
 IP-ASN,153894,no-resolve
@@ -869,6 +878,7 @@ IP-ASN,154270,no-resolve
 IP-ASN,198840,no-resolve
 IP-ASN,200140,no-resolve
 IP-ASN,200965,no-resolve
+IP-ASN,200983,no-resolve
 IP-ASN,201423,no-resolve
 IP-ASN,201666,no-resolve
 IP-ASN,202002,no-resolve
@@ -883,7 +893,14 @@ IP-ASN,214189,no-resolve
 IP-ASN,214510,no-resolve
 IP-ASN,215343,no-resolve
 IP-ASN,216425,no-resolve
+IP-ASN,217881,no-resolve
+IP-ASN,218018,no-resolve
+IP-ASN,218078,no-resolve
+IP-ASN,218134,no-resolve
+IP-ASN,218623,no-resolve
+IP-ASN,218681,no-resolve
 IP-ASN,218822,no-resolve
 IP-ASN,219351,no-resolve
 IP-ASN,219424,no-resolve
 IP-ASN,219432,no-resolve
+IP-ASN,401843,no-resolve

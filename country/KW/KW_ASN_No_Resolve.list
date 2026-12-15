@@ -1,6 +1,6 @@
 # KW 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:30
-# ASN: 75
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 79
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3225,no-resolve
@@ -16,6 +16,7 @@ IP-ASN,29029,no-resolve
 IP-ASN,29237,no-resolve
 IP-ASN,29357,no-resolve
 IP-ASN,35181,no-resolve
+IP-ASN,35512,no-resolve
 IP-ASN,39504,no-resolve
 IP-ASN,39682,no-resolve
 IP-ASN,41576,no-resolve
@@ -30,6 +31,7 @@ IP-ASN,43158,no-resolve
 IP-ASN,43184,no-resolve
 IP-ASN,43216,no-resolve
 IP-ASN,43852,no-resolve
+IP-ASN,47316,no-resolve
 IP-ASN,47442,no-resolve
 IP-ASN,47519,no-resolve
 IP-ASN,47589,no-resolve
@@ -66,6 +68,7 @@ IP-ASN,204638,no-resolve
 IP-ASN,205554,no-resolve
 IP-ASN,205780,no-resolve
 IP-ASN,206879,no-resolve
+IP-ASN,208125,no-resolve
 IP-ASN,208233,no-resolve
 IP-ASN,208710,no-resolve
 IP-ASN,208899,no-resolve
@@ -78,3 +81,4 @@ IP-ASN,213397,no-resolve
 IP-ASN,213749,no-resolve
 IP-ASN,215053,no-resolve
 IP-ASN,215713,no-resolve
+IP-ASN,218610,no-resolve

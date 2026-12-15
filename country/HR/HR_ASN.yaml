@@ -1,6 +1,6 @@
 # HR 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:27
-# ASN: 147
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 155
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -50,6 +50,7 @@ payload:
   - IP-ASN,42679
   - IP-ASN,43394
   - IP-ASN,43804
+  - IP-ASN,43823
   - IP-ASN,43953
   - IP-ASN,44260
   - IP-ASN,44306
@@ -101,6 +102,7 @@ payload:
   - IP-ASN,199565
   - IP-ASN,199847
   - IP-ASN,200248
+  - IP-ASN,200929
   - IP-ASN,200990
   - IP-ASN,201563
   - IP-ASN,201850
@@ -151,3 +153,9 @@ payload:
   - IP-ASN,214724
   - IP-ASN,215916
   - IP-ASN,216457
+  - IP-ASN,218058
+  - IP-ASN,218431
+  - IP-ASN,218649
+  - IP-ASN,218759
+  - IP-ASN,219108
+  - IP-ASN,219274

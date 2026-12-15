@@ -1,6 +1,6 @@
 # AE 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:28
-# ASN: 164
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 177
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,5384,no-resolve
@@ -54,6 +54,7 @@ IP-ASN,60117,no-resolve
 IP-ASN,60140,no-resolve
 IP-ASN,60499,no-resolve
 IP-ASN,60525,no-resolve
+IP-ASN,60666,no-resolve
 IP-ASN,60849,no-resolve
 IP-ASN,61081,no-resolve
 IP-ASN,61137,no-resolve
@@ -111,6 +112,7 @@ IP-ASN,206771,no-resolve
 IP-ASN,206797,no-resolve
 IP-ASN,206816,no-resolve
 IP-ASN,207418,no-resolve
+IP-ASN,207498,no-resolve
 IP-ASN,208006,no-resolve
 IP-ASN,208111,no-resolve
 IP-ASN,208278,no-resolve
@@ -123,6 +125,7 @@ IP-ASN,209043,no-resolve
 IP-ASN,209173,no-resolve
 IP-ASN,209526,no-resolve
 IP-ASN,209995,no-resolve
+IP-ASN,210277,no-resolve
 IP-ASN,210744,no-resolve
 IP-ASN,210838,no-resolve
 IP-ASN,211112,no-resolve
@@ -160,10 +163,20 @@ IP-ASN,216071,no-resolve
 IP-ASN,216154,no-resolve
 IP-ASN,216194,no-resolve
 IP-ASN,216382,no-resolve
+IP-ASN,217910,no-resolve
+IP-ASN,217987,no-resolve
+IP-ASN,218138,no-resolve
+IP-ASN,218334,no-resolve
+IP-ASN,218496,no-resolve
+IP-ASN,218528,no-resolve
+IP-ASN,218669,no-resolve
+IP-ASN,218764,no-resolve
 IP-ASN,218801,no-resolve
 IP-ASN,219017,no-resolve
+IP-ASN,219072,no-resolve
 IP-ASN,219105,no-resolve
 IP-ASN,219177,no-resolve
+IP-ASN,219258,no-resolve
 IP-ASN,219329,no-resolve
 IP-ASN,219337,no-resolve
 IP-ASN,219359,no-resolve

@@ -1,6 +1,6 @@
 # LI 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:32
-# ASN: 25
+# 最后更新： CST 2026-12-15 21:01:06
+# ASN: 26
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,13190,no-resolve
@@ -26,5 +26,6 @@ IP-ASN,202405,no-resolve
 IP-ASN,202908,no-resolve
 IP-ASN,204342,no-resolve
 IP-ASN,205183,no-resolve
+IP-ASN,205589,no-resolve
 IP-ASN,206478,no-resolve
 IP-ASN,213571,no-resolve

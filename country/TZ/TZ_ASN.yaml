@@ -1,6 +1,6 @@
 # TZ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:29
-# ASN: 105
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 110
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -53,6 +53,7 @@ payload:
   - IP-ASN,328139
   - IP-ASN,328294
   - IP-ASN,328325
+  - IP-ASN,328326
   - IP-ASN,328436
   - IP-ASN,328478
   - IP-ASN,328499
@@ -98,6 +99,7 @@ payload:
   - IP-ASN,329530
   - IP-ASN,329537
   - IP-ASN,329545
+  - IP-ASN,329548
   - IP-ASN,329595
   - IP-ASN,329603
   - IP-ASN,329627
@@ -106,6 +108,9 @@ payload:
   - IP-ASN,329657
   - IP-ASN,329662
   - IP-ASN,329677
+  - IP-ASN,329701
   - IP-ASN,329730
   - IP-ASN,329750
   - IP-ASN,329789
+  - IP-ASN,329825
+  - IP-ASN,329845

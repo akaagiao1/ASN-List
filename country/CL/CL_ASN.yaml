@@ -1,6 +1,6 @@
 # CL 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:22
-# ASN: 330
+# 最后更新： CST 2026-12-15 21:00:59
+# ASN: 338
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -131,6 +131,7 @@ payload:
   - IP-ASN,64152
   - IP-ASN,64161
   - IP-ASN,64166
+  - IP-ASN,64173
   - IP-ASN,213606
   - IP-ASN,262167
   - IP-ASN,262213
@@ -214,6 +215,7 @@ payload:
   - IP-ASN,266870
   - IP-ASN,266878
   - IP-ASN,266879
+  - IP-ASN,266881
   - IP-ASN,266887
   - IP-ASN,266891
   - IP-ASN,266900
@@ -225,6 +227,7 @@ payload:
   - IP-ASN,267717
   - IP-ASN,267724
   - IP-ASN,267728
+  - IP-ASN,267733
   - IP-ASN,267745
   - IP-ASN,267746
   - IP-ASN,267748
@@ -305,6 +308,7 @@ payload:
   - IP-ASN,273148
   - IP-ASN,273178
   - IP-ASN,273223
+  - IP-ASN,273236
   - IP-ASN,273237
   - IP-ASN,273822
   - IP-ASN,273834
@@ -333,4 +337,8 @@ payload:
   - IP-ASN,274233
   - IP-ASN,274312
   - IP-ASN,274327
+  - IP-ASN,275006
   - IP-ASN,275009
+  - IP-ASN,275044
+  - IP-ASN,275047
+  - IP-ASN,275064

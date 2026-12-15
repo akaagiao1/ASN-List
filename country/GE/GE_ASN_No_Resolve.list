@@ -1,6 +1,6 @@
 # GE 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:28
-# ASN: 147
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 158
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,9144,no-resolve
@@ -11,6 +11,7 @@ IP-ASN,21214,no-resolve
 IP-ASN,21276,no-resolve
 IP-ASN,24997,no-resolve
 IP-ASN,25249,no-resolve
+IP-ASN,28751,no-resolve
 IP-ASN,29289,no-resolve
 IP-ASN,34666,no-resolve
 IP-ASN,34797,no-resolve
@@ -32,6 +33,7 @@ IP-ASN,47644,no-resolve
 IP-ASN,47810,no-resolve
 IP-ASN,48393,no-resolve
 IP-ASN,48415,no-resolve
+IP-ASN,48538,no-resolve
 IP-ASN,49016,no-resolve
 IP-ASN,49129,no-resolve
 IP-ASN,49254,no-resolve
@@ -71,6 +73,7 @@ IP-ASN,199469,no-resolve
 IP-ASN,199595,no-resolve
 IP-ASN,199625,no-resolve
 IP-ASN,199872,no-resolve
+IP-ASN,199899,no-resolve
 IP-ASN,200476,no-resolve
 IP-ASN,200488,no-resolve
 IP-ASN,200568,no-resolve
@@ -119,12 +122,14 @@ IP-ASN,209064,no-resolve
 IP-ASN,209183,no-resolve
 IP-ASN,209263,no-resolve
 IP-ASN,209332,no-resolve
+IP-ASN,209663,no-resolve
 IP-ASN,209743,no-resolve
 IP-ASN,209786,no-resolve
 IP-ASN,210234,no-resolve
 IP-ASN,210580,no-resolve
 IP-ASN,210797,no-resolve
 IP-ASN,210808,no-resolve
+IP-ASN,210824,no-resolve
 IP-ASN,210850,no-resolve
 IP-ASN,210923,no-resolve
 IP-ASN,211322,no-resolve
@@ -148,5 +153,11 @@ IP-ASN,215594,no-resolve
 IP-ASN,215647,no-resolve
 IP-ASN,216300,no-resolve
 IP-ASN,216463,no-resolve
+IP-ASN,218025,no-resolve
+IP-ASN,218322,no-resolve
+IP-ASN,218574,no-resolve
+IP-ASN,218656,no-resolve
+IP-ASN,218687,no-resolve
+IP-ASN,218688,no-resolve
 IP-ASN,219010,no-resolve
 IP-ASN,219096,no-resolve

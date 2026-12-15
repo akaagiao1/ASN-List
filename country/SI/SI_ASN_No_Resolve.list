@@ -1,6 +1,6 @@
 # SI 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:24
-# ASN: 270
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 280
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1018,no-resolve
@@ -222,6 +222,7 @@ IP-ASN,199612,no-resolve
 IP-ASN,199638,no-resolve
 IP-ASN,199951,no-resolve
 IP-ASN,199971,no-resolve
+IP-ASN,200097,no-resolve
 IP-ASN,200325,no-resolve
 IP-ASN,201395,no-resolve
 IP-ASN,201522,no-resolve
@@ -232,6 +233,7 @@ IP-ASN,202442,no-resolve
 IP-ASN,202456,no-resolve
 IP-ASN,202547,no-resolve
 IP-ASN,202840,no-resolve
+IP-ASN,202988,no-resolve
 IP-ASN,203330,no-resolve
 IP-ASN,203466,no-resolve
 IP-ASN,203618,no-resolve
@@ -258,6 +260,7 @@ IP-ASN,209996,no-resolve
 IP-ASN,210197,no-resolve
 IP-ASN,210715,no-resolve
 IP-ASN,210719,no-resolve
+IP-ASN,211237,no-resolve
 IP-ASN,211256,no-resolve
 IP-ASN,211606,no-resolve
 IP-ASN,211776,no-resolve
@@ -270,6 +273,13 @@ IP-ASN,212979,no-resolve
 IP-ASN,213115,no-resolve
 IP-ASN,214167,no-resolve
 IP-ASN,214499,no-resolve
+IP-ASN,214850,no-resolve
 IP-ASN,215221,no-resolve
 IP-ASN,215472,no-resolve
+IP-ASN,215844,no-resolve
+IP-ASN,218065,no-resolve
+IP-ASN,218160,no-resolve
+IP-ASN,218691,no-resolve
+IP-ASN,218838,no-resolve
+IP-ASN,219154,no-resolve
 IP-ASN,219285,no-resolve

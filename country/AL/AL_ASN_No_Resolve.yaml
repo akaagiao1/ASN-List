@@ -1,12 +1,13 @@
 # AL 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:29
-# ASN: 124
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 126
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
   - IP-ASN,5414,no-resolve
   - IP-ASN,5576,no-resolve
   - IP-ASN,6843,no-resolve
+  - IP-ASN,8553,no-resolve
   - IP-ASN,8661,no-resolve
   - IP-ASN,12783,no-resolve
   - IP-ASN,21183,no-resolve
@@ -128,3 +129,4 @@ payload:
   - IP-ASN,216280,no-resolve
   - IP-ASN,216312,no-resolve
   - IP-ASN,216325,no-resolve
+  - IP-ASN,218244,no-resolve

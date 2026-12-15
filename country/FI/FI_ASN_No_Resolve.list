@@ -1,6 +1,6 @@
 # FI 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:23
-# ASN: 311
+# 最后更新： CST 2026-12-15 21:01:00
+# ASN: 315
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,375,no-resolve
@@ -185,6 +185,7 @@ IP-ASN,198737,no-resolve
 IP-ASN,198859,no-resolve
 IP-ASN,198936,no-resolve
 IP-ASN,199087,no-resolve
+IP-ASN,199122,no-resolve
 IP-ASN,199231,no-resolve
 IP-ASN,199254,no-resolve
 IP-ASN,199480,no-resolve
@@ -301,6 +302,7 @@ IP-ASN,213269,no-resolve
 IP-ASN,213468,no-resolve
 IP-ASN,213524,no-resolve
 IP-ASN,213547,no-resolve
+IP-ASN,213689,no-resolve
 IP-ASN,214044,no-resolve
 IP-ASN,214100,no-resolve
 IP-ASN,214494,no-resolve
@@ -311,6 +313,8 @@ IP-ASN,215629,no-resolve
 IP-ASN,215722,no-resolve
 IP-ASN,215776,no-resolve
 IP-ASN,216421,no-resolve
+IP-ASN,218387,no-resolve
+IP-ASN,218906,no-resolve
 IP-ASN,218938,no-resolve
 IP-ASN,219241,no-resolve
 IP-ASN,219261,no-resolve

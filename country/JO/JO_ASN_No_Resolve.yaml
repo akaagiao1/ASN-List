@@ -1,6 +1,6 @@
 # JO 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:31
-# ASN: 49
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 50
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -52,4 +52,5 @@ payload:
   - IP-ASN,212507,no-resolve
   - IP-ASN,214244,no-resolve
   - IP-ASN,215270,no-resolve
+  - IP-ASN,218939,no-resolve
   - IP-ASN,396076,no-resolve

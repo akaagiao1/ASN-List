@@ -1,6 +1,6 @@
 # CH 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:10
-# ASN: 787
+# 最后更新： CST 2026-12-15 21:00:48
+# ASN: 806
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,513,no-resolve
@@ -153,6 +153,7 @@ IP-ASN,30934,no-resolve
 IP-ASN,30935,no-resolve
 IP-ASN,30973,no-resolve
 IP-ASN,31004,no-resolve
+IP-ASN,31030,no-resolve
 IP-ASN,31051,no-resolve
 IP-ASN,31052,no-resolve
 IP-ASN,31097,no-resolve
@@ -200,6 +201,7 @@ IP-ASN,35635,no-resolve
 IP-ASN,35663,no-resolve
 IP-ASN,35712,no-resolve
 IP-ASN,35793,no-resolve
+IP-ASN,39037,no-resolve
 IP-ASN,39040,no-resolve
 IP-ASN,39132,no-resolve
 IP-ASN,39142,no-resolve
@@ -325,6 +327,7 @@ IP-ASN,48849,no-resolve
 IP-ASN,48857,no-resolve
 IP-ASN,48885,no-resolve
 IP-ASN,48971,no-resolve
+IP-ASN,48983,no-resolve
 IP-ASN,49043,no-resolve
 IP-ASN,49071,no-resolve
 IP-ASN,49113,no-resolve
@@ -336,6 +339,7 @@ IP-ASN,49457,no-resolve
 IP-ASN,49489,no-resolve
 IP-ASN,49520,no-resolve
 IP-ASN,49525,no-resolve
+IP-ASN,49625,no-resolve
 IP-ASN,49642,no-resolve
 IP-ASN,49865,no-resolve
 IP-ASN,49938,no-resolve
@@ -382,6 +386,7 @@ IP-ASN,56395,no-resolve
 IP-ASN,56554,no-resolve
 IP-ASN,56728,no-resolve
 IP-ASN,56743,no-resolve
+IP-ASN,56755,no-resolve
 IP-ASN,56798,no-resolve
 IP-ASN,56803,no-resolve
 IP-ASN,56817,no-resolve
@@ -432,6 +437,7 @@ IP-ASN,60385,no-resolve
 IP-ASN,60420,no-resolve
 IP-ASN,60478,no-resolve
 IP-ASN,60486,no-resolve
+IP-ASN,60633,no-resolve
 IP-ASN,60728,no-resolve
 IP-ASN,60785,no-resolve
 IP-ASN,60804,no-resolve
@@ -442,6 +448,7 @@ IP-ASN,61174,no-resolve
 IP-ASN,61232,no-resolve
 IP-ASN,61287,no-resolve
 IP-ASN,61309,no-resolve
+IP-ASN,61320,no-resolve
 IP-ASN,61322,no-resolve
 IP-ASN,61423,no-resolve
 IP-ASN,61970,no-resolve
@@ -458,6 +465,7 @@ IP-ASN,64442,no-resolve
 IP-ASN,64462,no-resolve
 IP-ASN,149476,no-resolve
 IP-ASN,196618,no-resolve
+IP-ASN,196620,no-resolve
 IP-ASN,196621,no-resolve
 IP-ASN,196651,no-resolve
 IP-ASN,196722,no-resolve
@@ -562,6 +570,8 @@ IP-ASN,203153,no-resolve
 IP-ASN,203200,no-resolve
 IP-ASN,203384,no-resolve
 IP-ASN,203434,no-resolve
+IP-ASN,203496,no-resolve
+IP-ASN,203521,no-resolve
 IP-ASN,203564,no-resolve
 IP-ASN,203639,no-resolve
 IP-ASN,203660,no-resolve
@@ -784,9 +794,18 @@ IP-ASN,216106,no-resolve
 IP-ASN,216220,no-resolve
 IP-ASN,216381,no-resolve
 IP-ASN,216434,no-resolve
+IP-ASN,217909,no-resolve
+IP-ASN,217966,no-resolve
+IP-ASN,218072,no-resolve
+IP-ASN,218349,no-resolve
+IP-ASN,218509,no-resolve
+IP-ASN,218592,no-resolve
+IP-ASN,218753,no-resolve
+IP-ASN,218941,no-resolve
 IP-ASN,219133,no-resolve
 IP-ASN,219234,no-resolve
 IP-ASN,219237,no-resolve
 IP-ASN,219256,no-resolve
+IP-ASN,219277,no-resolve
 IP-ASN,219360,no-resolve
 IP-ASN,219517,no-resolve

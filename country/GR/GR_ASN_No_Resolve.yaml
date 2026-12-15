@@ -1,6 +1,6 @@
 # GR 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:25
-# ASN: 232
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 238
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -109,6 +109,7 @@ payload:
   - IP-ASN,60911,no-resolve
   - IP-ASN,62061,no-resolve
   - IP-ASN,196945,no-resolve
+  - IP-ASN,197174,no-resolve
   - IP-ASN,197389,no-resolve
   - IP-ASN,197515,no-resolve
   - IP-ASN,197534,no-resolve
@@ -149,6 +150,7 @@ payload:
   - IP-ASN,203878,no-resolve
   - IP-ASN,204399,no-resolve
   - IP-ASN,204462,no-resolve
+  - IP-ASN,204618,no-resolve
   - IP-ASN,204932,no-resolve
   - IP-ASN,205053,no-resolve
   - IP-ASN,205298,no-resolve
@@ -187,6 +189,7 @@ payload:
   - IP-ASN,210312,no-resolve
   - IP-ASN,210473,no-resolve
   - IP-ASN,210477,no-resolve
+  - IP-ASN,210697,no-resolve
   - IP-ASN,210768,no-resolve
   - IP-ASN,211064,no-resolve
   - IP-ASN,211065,no-resolve
@@ -234,5 +237,8 @@ payload:
   - IP-ASN,215980,no-resolve
   - IP-ASN,216028,no-resolve
   - IP-ASN,216285,no-resolve
+  - IP-ASN,217936,no-resolve
+  - IP-ASN,218429,no-resolve
+  - IP-ASN,218454,no-resolve
   - IP-ASN,219249,no-resolve
   - IP-ASN,219459,no-resolve

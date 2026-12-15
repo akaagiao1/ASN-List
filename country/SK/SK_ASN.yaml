@@ -1,6 +1,6 @@
 # SK 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:25
-# ASN: 199
+# 最后更新： CST 2026-12-15 21:01:02
+# ASN: 201
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -72,6 +72,7 @@ payload:
   - IP-ASN,47483
   - IP-ASN,47867
   - IP-ASN,48133
+  - IP-ASN,48211
   - IP-ASN,48304
   - IP-ASN,48326
   - IP-ASN,48473
@@ -193,6 +194,7 @@ payload:
   - IP-ASN,212537
   - IP-ASN,212974
   - IP-ASN,213247
+  - IP-ASN,213609
   - IP-ASN,213906
   - IP-ASN,214072
   - IP-ASN,214087

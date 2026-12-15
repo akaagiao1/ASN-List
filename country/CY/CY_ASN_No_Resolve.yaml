@@ -1,6 +1,6 @@
 # CY 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:27
-# ASN: 138
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 149
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -58,6 +58,7 @@ payload:
   - IP-ASN,197648,no-resolve
   - IP-ASN,197675,no-resolve
   - IP-ASN,197785,no-resolve
+  - IP-ASN,198065,no-resolve
   - IP-ASN,198268,no-resolve
   - IP-ASN,198336,no-resolve
   - IP-ASN,198461,no-resolve
@@ -117,9 +118,11 @@ payload:
   - IP-ASN,209231,no-resolve
   - IP-ASN,209366,no-resolve
   - IP-ASN,209382,no-resolve
+  - IP-ASN,209562,no-resolve
   - IP-ASN,209617,no-resolve
   - IP-ASN,209625,no-resolve
   - IP-ASN,209772,no-resolve
+  - IP-ASN,209969,no-resolve
   - IP-ASN,210366,no-resolve
   - IP-ASN,210800,no-resolve
   - IP-ASN,211072,no-resolve
@@ -136,9 +139,17 @@ payload:
   - IP-ASN,215202,no-resolve
   - IP-ASN,215918,no-resolve
   - IP-ASN,216151,no-resolve
+  - IP-ASN,218023,no-resolve
+  - IP-ASN,218116,no-resolve
+  - IP-ASN,218310,no-resolve
+  - IP-ASN,218354,no-resolve
+  - IP-ASN,218795,no-resolve
   - IP-ASN,218830,no-resolve
+  - IP-ASN,218892,no-resolve
+  - IP-ASN,218960,no-resolve
   - IP-ASN,219020,no-resolve
   - IP-ASN,219055,no-resolve
   - IP-ASN,219153,no-resolve
+  - IP-ASN,219190,no-resolve
   - IP-ASN,219437,no-resolve
   - IP-ASN,219542,no-resolve

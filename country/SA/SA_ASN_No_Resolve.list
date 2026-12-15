@@ -1,6 +1,6 @@
 # SA 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:27
-# ASN: 173
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 176
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3311,no-resolve
@@ -8,6 +8,7 @@ IP-ASN,8895,no-resolve
 IP-ASN,12529,no-resolve
 IP-ASN,15505,no-resolve
 IP-ASN,21002,no-resolve
+IP-ASN,24731,no-resolve
 IP-ASN,25019,no-resolve
 IP-ASN,25233,no-resolve
 IP-ASN,28938,no-resolve
@@ -172,7 +173,9 @@ IP-ASN,215524,no-resolve
 IP-ASN,215557,no-resolve
 IP-ASN,215580,no-resolve
 IP-ASN,215611,no-resolve
+IP-ASN,215861,no-resolve
 IP-ASN,216292,no-resolve
 IP-ASN,216396,no-resolve
 IP-ASN,216419,no-resolve
 IP-ASN,216465,no-resolve
+IP-ASN,219128,no-resolve

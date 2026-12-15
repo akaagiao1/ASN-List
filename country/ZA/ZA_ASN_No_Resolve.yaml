@@ -1,6 +1,6 @@
 # ZA 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:15
-# ASN: 661
+# 最后更新： CST 2026-12-15 21:00:53
+# ASN: 677
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -44,6 +44,7 @@ payload:
   - IP-ASN,32653,no-resolve
   - IP-ASN,33762,no-resolve
   - IP-ASN,33769,no-resolve
+  - IP-ASN,34672,no-resolve
   - IP-ASN,35624,no-resolve
   - IP-ASN,35830,no-resolve
   - IP-ASN,36874,no-resolve
@@ -292,6 +293,7 @@ payload:
   - IP-ASN,328179,no-resolve
   - IP-ASN,328186,no-resolve
   - IP-ASN,328199,no-resolve
+  - IP-ASN,328205,no-resolve
   - IP-ASN,328206,no-resolve
   - IP-ASN,328209,no-resolve
   - IP-ASN,328210,no-resolve
@@ -392,6 +394,7 @@ payload:
   - IP-ASN,328513,no-resolve
   - IP-ASN,328517,no-resolve
   - IP-ASN,328518,no-resolve
+  - IP-ASN,328521,no-resolve
   - IP-ASN,328523,no-resolve
   - IP-ASN,328524,no-resolve
   - IP-ASN,328526,no-resolve
@@ -606,8 +609,10 @@ payload:
   - IP-ASN,329355,no-resolve
   - IP-ASN,329360,no-resolve
   - IP-ASN,329363,no-resolve
+  - IP-ASN,329368,no-resolve
   - IP-ASN,329369,no-resolve
   - IP-ASN,329371,no-resolve
+  - IP-ASN,329384,no-resolve
   - IP-ASN,329386,no-resolve
   - IP-ASN,329388,no-resolve
   - IP-ASN,329391,no-resolve
@@ -638,6 +643,7 @@ payload:
   - IP-ASN,329522,no-resolve
   - IP-ASN,329523,no-resolve
   - IP-ASN,329527,no-resolve
+  - IP-ASN,329532,no-resolve
   - IP-ASN,329541,no-resolve
   - IP-ASN,329546,no-resolve
   - IP-ASN,329557,no-resolve
@@ -658,10 +664,20 @@ payload:
   - IP-ASN,329644,no-resolve
   - IP-ASN,329648,no-resolve
   - IP-ASN,329668,no-resolve
+  - IP-ASN,329700,no-resolve
   - IP-ASN,329705,no-resolve
   - IP-ASN,329723,no-resolve
   - IP-ASN,329734,no-resolve
+  - IP-ASN,329735,no-resolve
   - IP-ASN,329758,no-resolve
   - IP-ASN,329759,no-resolve
+  - IP-ASN,329762,no-resolve
   - IP-ASN,329785,no-resolve
   - IP-ASN,329797,no-resolve
+  - IP-ASN,329800,no-resolve
+  - IP-ASN,329812,no-resolve
+  - IP-ASN,329819,no-resolve
+  - IP-ASN,329828,no-resolve
+  - IP-ASN,329833,no-resolve
+  - IP-ASN,329847,no-resolve
+  - IP-ASN,329860,no-resolve

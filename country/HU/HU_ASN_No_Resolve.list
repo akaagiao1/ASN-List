@@ -1,6 +1,6 @@
 # HU 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:24
-# ASN: 247
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 252
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2012,no-resolve
@@ -189,6 +189,7 @@ IP-ASN,206361,no-resolve
 IP-ASN,206814,no-resolve
 IP-ASN,206892,no-resolve
 IP-ASN,207107,no-resolve
+IP-ASN,207142,no-resolve
 IP-ASN,207233,no-resolve
 IP-ASN,207236,no-resolve
 IP-ASN,207255,no-resolve
@@ -248,5 +249,9 @@ IP-ASN,216010,no-resolve
 IP-ASN,216142,no-resolve
 IP-ASN,216431,no-resolve
 IP-ASN,216453,no-resolve
+IP-ASN,218098,no-resolve
+IP-ASN,218398,no-resolve
+IP-ASN,218624,no-resolve
+IP-ASN,218755,no-resolve
 IP-ASN,219111,no-resolve
 IP-ASN,219151,no-resolve

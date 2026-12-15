@@ -1,6 +1,6 @@
 # LV 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:24
-# ASN: 254
+# 最后更新： CST 2026-12-15 21:01:00
+# ASN: 274
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -100,6 +100,7 @@ payload:
   - IP-ASN,43877,no-resolve
   - IP-ASN,43956,no-resolve
   - IP-ASN,44105,no-resolve
+  - IP-ASN,44441,no-resolve
   - IP-ASN,44483,no-resolve
   - IP-ASN,44575,no-resolve
   - IP-ASN,44624,no-resolve
@@ -153,6 +154,7 @@ payload:
   - IP-ASN,61277,no-resolve
   - IP-ASN,62220,no-resolve
   - IP-ASN,62436,no-resolve
+  - IP-ASN,62453,no-resolve
   - IP-ASN,64421,no-resolve
   - IP-ASN,196948,no-resolve
   - IP-ASN,197325,no-resolve
@@ -246,6 +248,7 @@ payload:
   - IP-ASN,213164,no-resolve
   - IP-ASN,213166,no-resolve
   - IP-ASN,213601,no-resolve
+  - IP-ASN,213649,no-resolve
   - IP-ASN,213934,no-resolve
   - IP-ASN,214360,no-resolve
   - IP-ASN,214507,no-resolve
@@ -256,5 +259,22 @@ payload:
   - IP-ASN,215702,no-resolve
   - IP-ASN,215712,no-resolve
   - IP-ASN,216464,no-resolve
+  - IP-ASN,217869,no-resolve
+  - IP-ASN,217996,no-resolve
+  - IP-ASN,218026,no-resolve
+  - IP-ASN,218080,no-resolve
+  - IP-ASN,218085,no-resolve
+  - IP-ASN,218114,no-resolve
+  - IP-ASN,218147,no-resolve
+  - IP-ASN,218148,no-resolve
+  - IP-ASN,218149,no-resolve
+  - IP-ASN,218490,no-resolve
+  - IP-ASN,218491,no-resolve
+  - IP-ASN,218517,no-resolve
+  - IP-ASN,218527,no-resolve
+  - IP-ASN,218583,no-resolve
+  - IP-ASN,218612,no-resolve
+  - IP-ASN,218731,no-resolve
+  - IP-ASN,218884,no-resolve
   - IP-ASN,219434,no-resolve
   - IP-ASN,219443,no-resolve

@@ -1,6 +1,6 @@
 # RS 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:27
-# ASN: 162
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 169
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -123,6 +123,7 @@ payload:
   - IP-ASN,202749
   - IP-ASN,202977
   - IP-ASN,203186
+  - IP-ASN,203487
   - IP-ASN,203512
   - IP-ASN,203572
   - IP-ASN,203752
@@ -166,3 +167,9 @@ payload:
   - IP-ASN,215930
   - IP-ASN,216024
   - IP-ASN,216053
+  - IP-ASN,217900
+  - IP-ASN,218021
+  - IP-ASN,218664
+  - IP-ASN,218856
+  - IP-ASN,218861
+  - IP-ASN,219170

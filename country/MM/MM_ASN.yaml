@@ -1,6 +1,6 @@
 # MM 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:28
-# ASN: 132
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 134
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -121,6 +121,7 @@ payload:
   - IP-ASN,151826
   - IP-ASN,151965
   - IP-ASN,152140
+  - IP-ASN,152191
   - IP-ASN,152329
   - IP-ASN,152447
   - IP-ASN,152459
@@ -136,3 +137,4 @@ payload:
   - IP-ASN,154020
   - IP-ASN,154481
   - IP-ASN,154831
+  - IP-ASN,154860

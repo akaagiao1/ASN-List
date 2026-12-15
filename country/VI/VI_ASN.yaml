@@ -1,12 +1,14 @@
 # VI 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:34
-# ASN: 6
+# 最后更新： CST 2026-12-15 21:01:06
+# ASN: 8
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
+  - IP-ASN,13687
   - IP-ASN,14434
   - IP-ASN,20243
   - IP-ASN,22581
+  - IP-ASN,53248
   - IP-ASN,393275
   - IP-ASN,400099
   - IP-ASN,400741

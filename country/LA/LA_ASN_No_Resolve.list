@@ -1,6 +1,6 @@
 # LA 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:31
-# ASN: 29
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 30
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,9873,no-resolve
@@ -10,6 +10,7 @@ IP-ASN,17804,no-resolve
 IP-ASN,18385,no-resolve
 IP-ASN,23900,no-resolve
 IP-ASN,24337,no-resolve
+IP-ASN,32725,no-resolve
 IP-ASN,45906,no-resolve
 IP-ASN,55508,no-resolve
 IP-ASN,131267,no-resolve

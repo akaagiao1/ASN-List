@@ -1,6 +1,6 @@
 # LA 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:31
-# ASN: 29
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 30
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -11,6 +11,7 @@ payload:
   - IP-ASN,18385
   - IP-ASN,23900
   - IP-ASN,24337
+  - IP-ASN,32725
   - IP-ASN,45906
   - IP-ASN,55508
   - IP-ASN,131267

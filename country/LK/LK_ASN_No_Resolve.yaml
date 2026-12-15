@@ -1,6 +1,6 @@
 # LK 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:32
-# ASN: 23
+# 最后更新： CST 2026-12-15 21:01:06
+# ASN: 24
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -27,3 +27,4 @@ payload:
   - IP-ASN,152325,no-resolve
   - IP-ASN,153563,no-resolve
   - IP-ASN,204307,no-resolve
+  - IP-ASN,217984,no-resolve

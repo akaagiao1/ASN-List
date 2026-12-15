@@ -1,6 +1,6 @@
 # KE 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:25
-# ASN: 223
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 239
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,12455,no-resolve
@@ -219,10 +219,26 @@ IP-ASN,329707,no-resolve
 IP-ASN,329714,no-resolve
 IP-ASN,329715,no-resolve
 IP-ASN,329717,no-resolve
+IP-ASN,329729,no-resolve
 IP-ASN,329737,no-resolve
 IP-ASN,329741,no-resolve
 IP-ASN,329747,no-resolve
+IP-ASN,329749,no-resolve
 IP-ASN,329757,no-resolve
+IP-ASN,329760,no-resolve
 IP-ASN,329773,no-resolve
 IP-ASN,329783,no-resolve
 IP-ASN,329792,no-resolve
+IP-ASN,329793,no-resolve
+IP-ASN,329796,no-resolve
+IP-ASN,329799,no-resolve
+IP-ASN,329804,no-resolve
+IP-ASN,329805,no-resolve
+IP-ASN,329808,no-resolve
+IP-ASN,329816,no-resolve
+IP-ASN,329822,no-resolve
+IP-ASN,329839,no-resolve
+IP-ASN,329842,no-resolve
+IP-ASN,329843,no-resolve
+IP-ASN,329846,no-resolve
+IP-ASN,329849,no-resolve

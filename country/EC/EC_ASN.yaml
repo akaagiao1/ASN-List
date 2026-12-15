@@ -1,6 +1,6 @@
 # EC 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:25
-# ASN: 236
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 247
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -11,6 +11,7 @@ payload:
   - IP-ASN,22724
   - IP-ASN,23031
   - IP-ASN,23487
+  - IP-ASN,26600
   - IP-ASN,26613
   - IP-ASN,27668
   - IP-ASN,27738
@@ -43,6 +44,7 @@ payload:
   - IP-ASN,52458
   - IP-ASN,61468
   - IP-ASN,64110
+  - IP-ASN,64174
   - IP-ASN,262154
   - IP-ASN,262169
   - IP-ASN,262212
@@ -147,6 +149,7 @@ payload:
   - IP-ASN,271874
   - IP-ASN,271882
   - IP-ASN,271911
+  - IP-ASN,271919
   - IP-ASN,271923
   - IP-ASN,271929
   - IP-ASN,271933
@@ -188,6 +191,7 @@ payload:
   - IP-ASN,273035
   - IP-ASN,273040
   - IP-ASN,273068
+  - IP-ASN,273079
   - IP-ASN,273081
   - IP-ASN,273098
   - IP-ASN,273123
@@ -223,6 +227,7 @@ payload:
   - IP-ASN,274169
   - IP-ASN,274176
   - IP-ASN,274183
+  - IP-ASN,274188
   - IP-ASN,274196
   - IP-ASN,274231
   - IP-ASN,274252
@@ -240,3 +245,9 @@ payload:
   - IP-ASN,274967
   - IP-ASN,274968
   - IP-ASN,274981
+  - IP-ASN,274992
+  - IP-ASN,275026
+  - IP-ASN,275034
+  - IP-ASN,275039
+  - IP-ASN,275080
+  - IP-ASN,275085

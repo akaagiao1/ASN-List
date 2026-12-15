@@ -1,6 +1,6 @@
 # EE 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:26
-# ASN: 183
+# 最后更新： CST 2026-12-15 21:01:02
+# ASN: 194
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -54,6 +54,7 @@ payload:
   - IP-ASN,48539,no-resolve
   - IP-ASN,49191,no-resolve
   - IP-ASN,49604,no-resolve
+  - IP-ASN,50535,no-resolve
   - IP-ASN,50794,no-resolve
   - IP-ASN,51103,no-resolve
   - IP-ASN,51349,no-resolve
@@ -97,6 +98,7 @@ payload:
   - IP-ASN,199867,no-resolve
   - IP-ASN,200326,no-resolve
   - IP-ASN,200804,no-resolve
+  - IP-ASN,201256,no-resolve
   - IP-ASN,201273,no-resolve
   - IP-ASN,201601,no-resolve
   - IP-ASN,201613,no-resolve
@@ -178,6 +180,7 @@ payload:
   - IP-ASN,214776,no-resolve
   - IP-ASN,214790,no-resolve
   - IP-ASN,214919,no-resolve
+  - IP-ASN,214976,no-resolve
   - IP-ASN,215447,no-resolve
   - IP-ASN,215467,no-resolve
   - IP-ASN,215709,no-resolve
@@ -185,5 +188,13 @@ payload:
   - IP-ASN,216253,no-resolve
   - IP-ASN,216263,no-resolve
   - IP-ASN,216408,no-resolve
+  - IP-ASN,217964,no-resolve
+  - IP-ASN,218109,no-resolve
+  - IP-ASN,218288,no-resolve
+  - IP-ASN,218519,no-resolve
+  - IP-ASN,218522,no-resolve
+  - IP-ASN,218648,no-resolve
+  - IP-ASN,218809,no-resolve
+  - IP-ASN,219038,no-resolve
   - IP-ASN,219377,no-resolve
   - IP-ASN,219436,no-resolve

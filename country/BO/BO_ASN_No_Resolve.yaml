@@ -1,6 +1,6 @@
 # BO 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:30
-# ASN: 56
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 59
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -18,9 +18,11 @@ payload:
   - IP-ASN,52499,no-resolve
   - IP-ASN,61458,no-resolve
   - IP-ASN,61475,no-resolve
+  - IP-ASN,64119,no-resolve
   - IP-ASN,199343,no-resolve
   - IP-ASN,204655,no-resolve
   - IP-ASN,211397,no-resolve
+  - IP-ASN,218678,no-resolve
   - IP-ASN,262159,no-resolve
   - IP-ASN,262161,no-resolve
   - IP-ASN,263242,no-resolve
@@ -60,3 +62,4 @@ payload:
   - IP-ASN,273984,no-resolve
   - IP-ASN,274026,no-resolve
   - IP-ASN,274273,no-resolve
+  - IP-ASN,275069,no-resolve

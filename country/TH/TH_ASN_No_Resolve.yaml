@@ -1,6 +1,6 @@
 # TH 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:20
-# ASN: 478
+# 最后更新： CST 2026-12-15 21:00:57
+# ASN: 481
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -101,6 +101,7 @@ payload:
   - IP-ASN,24465,no-resolve
   - IP-ASN,24475,no-resolve
   - IP-ASN,24540,no-resolve
+  - IP-ASN,24573,no-resolve
   - IP-ASN,37930,no-resolve
   - IP-ASN,37932,no-resolve
   - IP-ASN,37983,no-resolve
@@ -474,6 +475,7 @@ payload:
   - IP-ASN,154502,no-resolve
   - IP-ASN,154575,no-resolve
   - IP-ASN,154731,no-resolve
+  - IP-ASN,154803,no-resolve
   - IP-ASN,199884,no-resolve
   - IP-ASN,200181,no-resolve
   - IP-ASN,202828,no-resolve
@@ -481,4 +483,5 @@ payload:
   - IP-ASN,215748,no-resolve
   - IP-ASN,216049,no-resolve
   - IP-ASN,218811,no-resolve
+  - IP-ASN,401819,no-resolve
   - IP-ASN,402386,no-resolve

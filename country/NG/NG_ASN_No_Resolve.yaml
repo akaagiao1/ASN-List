@@ -1,6 +1,6 @@
 # NG 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:24
-# ASN: 234
+# 最后更新： CST 2026-12-15 21:01:01
+# ASN: 242
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -87,11 +87,13 @@ payload:
   - IP-ASN,37659,no-resolve
   - IP-ASN,37660,no-resolve
   - IP-ASN,37661,no-resolve
+  - IP-ASN,37676,no-resolve
   - IP-ASN,37682,no-resolve
   - IP-ASN,37686,no-resolve
   - IP-ASN,37687,no-resolve
   - IP-ASN,37688,no-resolve
   - IP-ASN,37714,no-resolve
+  - IP-ASN,197752,no-resolve
   - IP-ASN,214354,no-resolve
   - IP-ASN,215340,no-resolve
   - IP-ASN,218942,no-resolve
@@ -106,6 +108,7 @@ payload:
   - IP-ASN,327898,no-resolve
   - IP-ASN,327924,no-resolve
   - IP-ASN,327942,no-resolve
+  - IP-ASN,327952,no-resolve
   - IP-ASN,327953,no-resolve
   - IP-ASN,327981,no-resolve
   - IP-ASN,327985,no-resolve
@@ -126,9 +129,11 @@ payload:
   - IP-ASN,328240,no-resolve
   - IP-ASN,328256,no-resolve
   - IP-ASN,328305,no-resolve
+  - IP-ASN,328309,no-resolve
   - IP-ASN,328324,no-resolve
   - IP-ASN,328332,no-resolve
   - IP-ASN,328357,no-resolve
+  - IP-ASN,328362,no-resolve
   - IP-ASN,328376,no-resolve
   - IP-ASN,328387,no-resolve
   - IP-ASN,328401,no-resolve
@@ -218,9 +223,11 @@ payload:
   - IP-ASN,329490,no-resolve
   - IP-ASN,329503,no-resolve
   - IP-ASN,329511,no-resolve
+  - IP-ASN,329519,no-resolve
   - IP-ASN,329534,no-resolve
   - IP-ASN,329547,no-resolve
   - IP-ASN,329550,no-resolve
+  - IP-ASN,329560,no-resolve
   - IP-ASN,329568,no-resolve
   - IP-ASN,329577,no-resolve
   - IP-ASN,329579,no-resolve
@@ -238,3 +245,4 @@ payload:
   - IP-ASN,329739,no-resolve
   - IP-ASN,329740,no-resolve
   - IP-ASN,329751,no-resolve
+  - IP-ASN,329772,no-resolve

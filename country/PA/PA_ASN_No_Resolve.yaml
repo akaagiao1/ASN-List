@@ -1,6 +1,6 @@
 # PA 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:28
-# ASN: 97
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 100
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -64,6 +64,8 @@ payload:
   - IP-ASN,209588,no-resolve
   - IP-ASN,209854,no-resolve
   - IP-ASN,212105,no-resolve
+  - IP-ASN,218169,no-resolve
+  - IP-ASN,218281,no-resolve
   - IP-ASN,262198,no-resolve
   - IP-ASN,262218,no-resolve
   - IP-ASN,262225,no-resolve
@@ -100,4 +102,5 @@ payload:
   - IP-ASN,273888,no-resolve
   - IP-ASN,273907,no-resolve
   - IP-ASN,274135,no-resolve
+  - IP-ASN,274147,no-resolve
   - IP-ASN,274865,no-resolve

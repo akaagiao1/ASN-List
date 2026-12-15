@@ -1,6 +1,6 @@
 # BG 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:16
-# ASN: 678
+# 最后更新： CST 2026-12-15 21:00:54
+# ASN: 696
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2111,no-resolve
@@ -348,6 +348,7 @@ IP-ASN,57463,no-resolve
 IP-ASN,57509,no-resolve
 IP-ASN,57538,no-resolve
 IP-ASN,57546,no-resolve
+IP-ASN,57551,no-resolve
 IP-ASN,57619,no-resolve
 IP-ASN,57622,no-resolve
 IP-ASN,57634,no-resolve
@@ -459,6 +460,7 @@ IP-ASN,199209,no-resolve
 IP-ASN,199221,no-resolve
 IP-ASN,199230,no-resolve
 IP-ASN,199364,no-resolve
+IP-ASN,199388,no-resolve
 IP-ASN,199442,no-resolve
 IP-ASN,199512,no-resolve
 IP-ASN,199702,no-resolve
@@ -631,6 +633,7 @@ IP-ASN,210646,no-resolve
 IP-ASN,210672,no-resolve
 IP-ASN,210746,no-resolve
 IP-ASN,210754,no-resolve
+IP-ASN,210769,no-resolve
 IP-ASN,210992,no-resolve
 IP-ASN,211128,no-resolve
 IP-ASN,211159,no-resolve
@@ -643,6 +646,7 @@ IP-ASN,211772,no-resolve
 IP-ASN,212023,no-resolve
 IP-ASN,212115,no-resolve
 IP-ASN,212363,no-resolve
+IP-ASN,212370,no-resolve
 IP-ASN,212416,no-resolve
 IP-ASN,212533,no-resolve
 IP-ASN,212561,no-resolve
@@ -655,6 +659,7 @@ IP-ASN,213090,no-resolve
 IP-ASN,213093,no-resolve
 IP-ASN,213271,no-resolve
 IP-ASN,213357,no-resolve
+IP-ASN,213446,no-resolve
 IP-ASN,213514,no-resolve
 IP-ASN,213640,no-resolve
 IP-ASN,213833,no-resolve
@@ -663,6 +668,7 @@ IP-ASN,214234,no-resolve
 IP-ASN,214296,no-resolve
 IP-ASN,214342,no-resolve
 IP-ASN,214433,no-resolve
+IP-ASN,214471,no-resolve
 IP-ASN,214795,no-resolve
 IP-ASN,214812,no-resolve
 IP-ASN,214879,no-resolve
@@ -678,6 +684,18 @@ IP-ASN,216148,no-resolve
 IP-ASN,216272,no-resolve
 IP-ASN,216286,no-resolve
 IP-ASN,216295,no-resolve
+IP-ASN,218046,no-resolve
+IP-ASN,218137,no-resolve
+IP-ASN,218156,no-resolve
+IP-ASN,218219,no-resolve
+IP-ASN,218236,no-resolve
+IP-ASN,218408,no-resolve
+IP-ASN,218466,no-resolve
+IP-ASN,218483,no-resolve
+IP-ASN,218505,no-resolve
+IP-ASN,218532,no-resolve
+IP-ASN,218660,no-resolve
+IP-ASN,218676,no-resolve
 IP-ASN,219049,no-resolve
 IP-ASN,219197,no-resolve
 IP-ASN,219415,no-resolve

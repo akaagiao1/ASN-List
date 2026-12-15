@@ -1,6 +1,6 @@
 # CI 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:32
-# ASN: 20
+# 最后更新： CST 2026-12-15 21:01:06
+# ASN: 22
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,29571,no-resolve
@@ -23,3 +23,5 @@ IP-ASN,329372,no-resolve
 IP-ASN,329586,no-resolve
 IP-ASN,329602,no-resolve
 IP-ASN,329666,no-resolve
+IP-ASN,329779,no-resolve
+IP-ASN,329784,no-resolve

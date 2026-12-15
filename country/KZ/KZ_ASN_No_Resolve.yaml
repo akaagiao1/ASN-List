@@ -1,6 +1,6 @@
 # KZ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:26
-# ASN: 217
+# 最后更新： CST 2026-12-15 21:01:02
+# ASN: 234
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -29,7 +29,6 @@ payload:
   - IP-ASN,35566,no-resolve
   - IP-ASN,35673,no-resolve
   - IP-ASN,39188,no-resolve
-  - IP-ASN,39221,no-resolve
   - IP-ASN,39318,no-resolve
   - IP-ASN,39433,no-resolve
   - IP-ASN,39510,no-resolve
@@ -217,7 +216,25 @@ payload:
   - IP-ASN,216202,no-resolve
   - IP-ASN,216384,no-resolve
   - IP-ASN,216473,no-resolve
+  - IP-ASN,217864,no-resolve
+  - IP-ASN,218049,no-resolve
+  - IP-ASN,218120,no-resolve
+  - IP-ASN,218122,no-resolve
+  - IP-ASN,218184,no-resolve
+  - IP-ASN,218225,no-resolve
+  - IP-ASN,218311,no-resolve
+  - IP-ASN,218341,no-resolve
+  - IP-ASN,218409,no-resolve
+  - IP-ASN,218421,no-resolve
+  - IP-ASN,218433,no-resolve
+  - IP-ASN,218493,no-resolve
+  - IP-ASN,218782,no-resolve
+  - IP-ASN,218992,no-resolve
+  - IP-ASN,219054,no-resolve
   - IP-ASN,219077,no-resolve
+  - IP-ASN,219091,no-resolve
   - IP-ASN,219109,no-resolve
+  - IP-ASN,219116,no-resolve
   - IP-ASN,219138,no-resolve
+  - IP-ASN,219186,no-resolve
   - IP-ASN,219353,no-resolve

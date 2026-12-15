@@ -1,6 +1,6 @@
 # PR 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:29
-# ASN: 97
+# 最后更新： CST 2026-12-15 21:01:04
+# ASN: 100
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3838,no-resolve
@@ -47,6 +47,7 @@ IP-ASN,46869,no-resolve
 IP-ASN,46941,no-resolve
 IP-ASN,46962,no-resolve
 IP-ASN,53764,no-resolve
+IP-ASN,53992,no-resolve
 IP-ASN,54123,no-resolve
 IP-ASN,54835,no-resolve
 IP-ASN,54848,no-resolve
@@ -54,6 +55,7 @@ IP-ASN,55068,no-resolve
 IP-ASN,62627,no-resolve
 IP-ASN,62913,no-resolve
 IP-ASN,62931,no-resolve
+IP-ASN,63240,no-resolve
 IP-ASN,63308,no-resolve
 IP-ASN,63393,no-resolve
 IP-ASN,393573,no-resolve
@@ -100,3 +102,4 @@ IP-ASN,401421,no-resolve
 IP-ASN,401436,no-resolve
 IP-ASN,401831,no-resolve
 IP-ASN,401866,no-resolve
+IP-ASN,402024,no-resolve

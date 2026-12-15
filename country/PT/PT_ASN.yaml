@@ -1,6 +1,6 @@
 # PT 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:27
-# ASN: 138
+# 最后更新： CST 2026-12-15 21:01:03
+# ASN: 144
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -67,13 +67,16 @@ payload:
   - IP-ASN,47784
   - IP-ASN,47787
   - IP-ASN,47943
+  - IP-ASN,49349
   - IP-ASN,49941
   - IP-ASN,50271
   - IP-ASN,50293
   - IP-ASN,50666
+  - IP-ASN,51126
   - IP-ASN,51171
   - IP-ASN,51512
   - IP-ASN,52042
+  - IP-ASN,56849
   - IP-ASN,57350
   - IP-ASN,59528
   - IP-ASN,59690
@@ -131,6 +134,7 @@ payload:
   - IP-ASN,213277
   - IP-ASN,213285
   - IP-ASN,213367
+  - IP-ASN,213886
   - IP-ASN,213994
   - IP-ASN,214212
   - IP-ASN,214213
@@ -141,4 +145,6 @@ payload:
   - IP-ASN,215306
   - IP-ASN,215446
   - IP-ASN,216237
+  - IP-ASN,218899
+  - IP-ASN,218944
   - IP-ASN,219175

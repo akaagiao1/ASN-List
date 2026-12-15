@@ -1,6 +1,6 @@
 # VN 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:15
-# ASN: 548
+# 最后更新： CST 2026-12-15 21:00:53
+# ASN: 569
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,7552,no-resolve
@@ -52,6 +52,7 @@ IP-ASN,45556,no-resolve
 IP-ASN,45557,no-resolve
 IP-ASN,45894,no-resolve
 IP-ASN,45896,no-resolve
+IP-ASN,45898,no-resolve
 IP-ASN,45899,no-resolve
 IP-ASN,45900,no-resolve
 IP-ASN,45901,no-resolve
@@ -76,6 +77,7 @@ IP-ASN,55323,no-resolve
 IP-ASN,55324,no-resolve
 IP-ASN,56141,no-resolve
 IP-ASN,56142,no-resolve
+IP-ASN,56143,no-resolve
 IP-ASN,56144,no-resolve
 IP-ASN,56146,no-resolve
 IP-ASN,56147,no-resolve
@@ -207,6 +209,7 @@ IP-ASN,131440,no-resolve
 IP-ASN,132206,no-resolve
 IP-ASN,132369,no-resolve
 IP-ASN,133047,no-resolve
+IP-ASN,133056,no-resolve
 IP-ASN,135901,no-resolve
 IP-ASN,135904,no-resolve
 IP-ASN,135905,no-resolve
@@ -283,6 +286,8 @@ IP-ASN,135994,no-resolve
 IP-ASN,135997,no-resolve
 IP-ASN,135998,no-resolve
 IP-ASN,135999,no-resolve
+IP-ASN,137916,no-resolve
+IP-ASN,139772,no-resolve
 IP-ASN,140739,no-resolve
 IP-ASN,140742,no-resolve
 IP-ASN,140745,no-resolve
@@ -302,7 +307,9 @@ IP-ASN,140769,no-resolve
 IP-ASN,140770,no-resolve
 IP-ASN,140774,no-resolve
 IP-ASN,140775,no-resolve
+IP-ASN,140778,no-resolve
 IP-ASN,140781,no-resolve
+IP-ASN,140785,no-resolve
 IP-ASN,140787,no-resolve
 IP-ASN,140789,no-resolve
 IP-ASN,140791,no-resolve
@@ -328,8 +335,13 @@ IP-ASN,140830,no-resolve
 IP-ASN,140831,no-resolve
 IP-ASN,140832,no-resolve
 IP-ASN,142025,no-resolve
+IP-ASN,142055,no-resolve
+IP-ASN,142117,no-resolve
 IP-ASN,142211,no-resolve
+IP-ASN,142260,no-resolve
 IP-ASN,142294,no-resolve
+IP-ASN,149044,no-resolve
+IP-ASN,149046,no-resolve
 IP-ASN,149062,no-resolve
 IP-ASN,149065,no-resolve
 IP-ASN,149068,no-resolve
@@ -384,6 +396,7 @@ IP-ASN,149157,no-resolve
 IP-ASN,149159,no-resolve
 IP-ASN,149160,no-resolve
 IP-ASN,149161,no-resolve
+IP-ASN,150323,no-resolve
 IP-ASN,150344,no-resolve
 IP-ASN,150814,no-resolve
 IP-ASN,150818,no-resolve
@@ -398,6 +411,7 @@ IP-ASN,150830,no-resolve
 IP-ASN,150836,no-resolve
 IP-ASN,150837,no-resolve
 IP-ASN,150838,no-resolve
+IP-ASN,150841,no-resolve
 IP-ASN,150842,no-resolve
 IP-ASN,150846,no-resolve
 IP-ASN,150850,no-resolve
@@ -447,6 +461,7 @@ IP-ASN,151917,no-resolve
 IP-ASN,151922,no-resolve
 IP-ASN,151923,no-resolve
 IP-ASN,151926,no-resolve
+IP-ASN,151930,no-resolve
 IP-ASN,151938,no-resolve
 IP-ASN,151942,no-resolve
 IP-ASN,152933,no-resolve
@@ -459,6 +474,7 @@ IP-ASN,152949,no-resolve
 IP-ASN,152953,no-resolve
 IP-ASN,152955,no-resolve
 IP-ASN,152959,no-resolve
+IP-ASN,152963,no-resolve
 IP-ASN,152966,no-resolve
 IP-ASN,152968,no-resolve
 IP-ASN,152969,no-resolve
@@ -475,6 +491,7 @@ IP-ASN,152990,no-resolve
 IP-ASN,152992,no-resolve
 IP-ASN,152993,no-resolve
 IP-ASN,152994,no-resolve
+IP-ASN,152995,no-resolve
 IP-ASN,152999,no-resolve
 IP-ASN,153003,no-resolve
 IP-ASN,153004,no-resolve
@@ -516,6 +533,7 @@ IP-ASN,153650,no-resolve
 IP-ASN,153651,no-resolve
 IP-ASN,153683,no-resolve
 IP-ASN,153713,no-resolve
+IP-ASN,153732,no-resolve
 IP-ASN,153741,no-resolve
 IP-ASN,153780,no-resolve
 IP-ASN,153830,no-resolve
@@ -543,7 +561,9 @@ IP-ASN,154697,no-resolve
 IP-ASN,154699,no-resolve
 IP-ASN,154706,no-resolve
 IP-ASN,154781,no-resolve
+IP-ASN,154782,no-resolve
 IP-ASN,154806,no-resolve
+IP-ASN,154807,no-resolve
 IP-ASN,154814,no-resolve
 IP-ASN,199890,no-resolve
 IP-ASN,200250,no-resolve
@@ -551,3 +571,4 @@ IP-ASN,202602,no-resolve
 IP-ASN,206098,no-resolve
 IP-ASN,206586,no-resolve
 IP-ASN,209988,no-resolve
+IP-ASN,218270,no-resolve

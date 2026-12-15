@@ -1,6 +1,6 @@
 # MZ 的 ASN 信息
-# 最后更新： CST 2026-12-02 21:59:31
-# ASN: 30
+# 最后更新： CST 2026-12-15 21:01:05
+# ASN: 32
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -29,8 +29,10 @@ payload:
   - IP-ASN,328591,no-resolve
   - IP-ASN,329310,no-resolve
   - IP-ASN,329394,no-resolve
+  - IP-ASN,329491,no-resolve
   - IP-ASN,329516,no-resolve
   - IP-ASN,329533,no-resolve
   - IP-ASN,329689,no-resolve
   - IP-ASN,329756,no-resolve
   - IP-ASN,329769,no-resolve
+  - IP-ASN,329832,no-resolve

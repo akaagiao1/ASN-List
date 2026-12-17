@@ -1,6 +1,6 @@
 # CH 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:00:48
-# ASN: 806
+# 最后更新： CST 2026-12-18 04:45:37
+# ASN: 808
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -795,6 +795,8 @@ payload:
   - IP-ASN,216220,no-resolve
   - IP-ASN,216381,no-resolve
   - IP-ASN,216434,no-resolve
+  - IP-ASN,216467,no-resolve
+  - IP-ASN,217856,no-resolve
   - IP-ASN,217909,no-resolve
   - IP-ASN,217966,no-resolve
   - IP-ASN,218072,no-resolve

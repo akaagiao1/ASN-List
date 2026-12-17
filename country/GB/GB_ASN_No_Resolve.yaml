@@ -1,6 +1,6 @@
 # GB 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:00:07
-# ASN: 2421
+# 最后更新： CST 2026-12-18 04:44:57
+# ASN: 2425
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1252,6 +1252,7 @@ payload:
   - IP-ASN,200124,no-resolve
   - IP-ASN,200147,no-resolve
   - IP-ASN,200164,no-resolve
+  - IP-ASN,200167,no-resolve
   - IP-ASN,200198,no-resolve
   - IP-ASN,200203,no-resolve
   - IP-ASN,200251,no-resolve
@@ -2273,6 +2274,8 @@ payload:
   - IP-ASN,216376,no-resolve
   - IP-ASN,216394,no-resolve
   - IP-ASN,216405,no-resolve
+  - IP-ASN,217817,no-resolve
+  - IP-ASN,217821,no-resolve
   - IP-ASN,217845,no-resolve
   - IP-ASN,217859,no-resolve
   - IP-ASN,217888,no-resolve
@@ -2282,6 +2285,7 @@ payload:
   - IP-ASN,217933,no-resolve
   - IP-ASN,217939,no-resolve
   - IP-ASN,217963,no-resolve
+  - IP-ASN,217973,no-resolve
   - IP-ASN,217974,no-resolve
   - IP-ASN,217989,no-resolve
   - IP-ASN,217994,no-resolve

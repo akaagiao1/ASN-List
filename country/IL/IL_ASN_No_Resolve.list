@@ -1,6 +1,6 @@
 # IL 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:01:00
-# ASN: 347
+# 最后更新： CST 2026-12-18 04:45:50
+# ASN: 349
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,378,no-resolve
@@ -336,8 +336,10 @@ IP-ASN,216162,no-resolve
 IP-ASN,216266,no-resolve
 IP-ASN,216306,no-resolve
 IP-ASN,216429,no-resolve
+IP-ASN,217990,no-resolve
 IP-ASN,218027,no-resolve
 IP-ASN,218447,no-resolve
+IP-ASN,218590,no-resolve
 IP-ASN,218823,no-resolve
 IP-ASN,218870,no-resolve
 IP-ASN,218872,no-resolve

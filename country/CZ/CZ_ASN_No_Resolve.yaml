@@ -1,6 +1,6 @@
 # CZ 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:00:56
-# ASN: 616
+# 最后更新： CST 2026-12-18 04:45:46
+# ASN: 618
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -434,6 +434,7 @@ payload:
   - IP-ASN,204007,no-resolve
   - IP-ASN,204064,no-resolve
   - IP-ASN,204080,no-resolve
+  - IP-ASN,204084,no-resolve
   - IP-ASN,204113,no-resolve
   - IP-ASN,204150,no-resolve
   - IP-ASN,204165,no-resolve
@@ -613,6 +614,7 @@ payload:
   - IP-ASN,216021,no-resolve
   - IP-ASN,216339,no-resolve
   - IP-ASN,216450,no-resolve
+  - IP-ASN,217805,no-resolve
   - IP-ASN,217857,no-resolve
   - IP-ASN,218102,no-resolve
   - IP-ASN,218484,no-resolve

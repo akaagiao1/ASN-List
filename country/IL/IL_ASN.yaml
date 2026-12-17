@@ -1,6 +1,6 @@
 # IL 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:01:00
-# ASN: 347
+# 最后更新： CST 2026-12-18 04:45:50
+# ASN: 349
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -337,8 +337,10 @@ payload:
   - IP-ASN,216266
   - IP-ASN,216306
   - IP-ASN,216429
+  - IP-ASN,217990
   - IP-ASN,218027
   - IP-ASN,218447
+  - IP-ASN,218590
   - IP-ASN,218823
   - IP-ASN,218870
   - IP-ASN,218872

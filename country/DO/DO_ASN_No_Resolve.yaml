@@ -1,6 +1,6 @@
 # DO 的 ASN 信息
-# 最后更新： CST 2026-12-15 21:01:03
-# ASN: 207
+# 最后更新： CST 2026-12-18 04:45:54
+# ASN: 208
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -205,6 +205,7 @@ payload:
   - IP-ASN,274993,no-resolve
   - IP-ASN,275000,no-resolve
   - IP-ASN,275025,no-resolve
+  - IP-ASN,275038,no-resolve
   - IP-ASN,275059,no-resolve
   - IP-ASN,275060,no-resolve
   - IP-ASN,275062,no-resolve

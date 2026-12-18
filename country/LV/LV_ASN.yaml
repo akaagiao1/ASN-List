@@ -1,5 +1,5 @@
 # LV 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:51
+# 最后更新： CST 2026-12-19 04:56:24
 # ASN: 274
 # 由 Kwisma 制作，保留所有权利。
 
@@ -100,7 +100,6 @@ payload:
   - IP-ASN,43877
   - IP-ASN,43956
   - IP-ASN,44105
-  - IP-ASN,44441
   - IP-ASN,44483
   - IP-ASN,44575
   - IP-ASN,44624
@@ -240,6 +239,7 @@ payload:
   - IP-ASN,211838
   - IP-ASN,211885
   - IP-ASN,212132
+  - IP-ASN,212451
   - IP-ASN,212496
   - IP-ASN,212676
   - IP-ASN,212717

@@ -1,6 +1,6 @@
 # HU 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:51
-# ASN: 252
+# 最后更新： CST 2026-12-19 04:56:25
+# ASN: 253
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -10,6 +10,7 @@ payload:
   - IP-ASN,3244,no-resolve
   - IP-ASN,3314,no-resolve
   - IP-ASN,5483,no-resolve
+  - IP-ASN,5507,no-resolve
   - IP-ASN,5594,no-resolve
   - IP-ASN,6711,no-resolve
   - IP-ASN,6784,no-resolve

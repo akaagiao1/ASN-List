@@ -1,6 +1,6 @@
 # AM 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:56
-# ASN: 138
+# 最后更新： CST 2026-12-19 04:56:29
+# ASN: 139
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -141,4 +141,5 @@ payload:
   - IP-ASN,218702,no-resolve
   - IP-ASN,218847,no-resolve
   - IP-ASN,219209,no-resolve
+  - IP-ASN,219244,no-resolve
   - IP-ASN,219322,no-resolve

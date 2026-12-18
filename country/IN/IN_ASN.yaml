@@ -1,6 +1,6 @@
 # IN 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:44:49
-# ASN: 3065
+# 最后更新： CST 2026-12-19 04:55:03
+# ASN: 3067
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1349,6 +1349,7 @@ payload:
   - IP-ASN,137000
   - IP-ASN,137004
   - IP-ASN,137035
+  - IP-ASN,137045
   - IP-ASN,137076
   - IP-ASN,137083
   - IP-ASN,137084
@@ -3006,6 +3007,7 @@ payload:
   - IP-ASN,154944
   - IP-ASN,154947
   - IP-ASN,154950
+  - IP-ASN,154955
   - IP-ASN,154960
   - IP-ASN,154961
   - IP-ASN,154968

@@ -1,6 +1,6 @@
 # DE 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:05
-# ASN: 2694
+# 最后更新： CST 2026-12-19 04:55:24
+# ASN: 2699
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -814,6 +814,7 @@ payload:
   - IP-ASN,44404
   - IP-ASN,44409
   - IP-ASN,44415
+  - IP-ASN,44441
   - IP-ASN,44486
   - IP-ASN,44496
   - IP-ASN,44499
@@ -2595,6 +2596,8 @@ payload:
   - IP-ASN,216427
   - IP-ASN,216451
   - IP-ASN,216459
+  - IP-ASN,217789
+  - IP-ASN,217825
   - IP-ASN,217875
   - IP-ASN,217922
   - IP-ASN,217997
@@ -2617,6 +2620,7 @@ payload:
   - IP-ASN,218229
   - IP-ASN,218235
   - IP-ASN,218243
+  - IP-ASN,218247
   - IP-ASN,218255
   - IP-ASN,218266
   - IP-ASN,218277
@@ -2663,6 +2667,7 @@ payload:
   - IP-ASN,218963
   - IP-ASN,219059
   - IP-ASN,219074
+  - IP-ASN,219086
   - IP-ASN,219090
   - IP-ASN,219110
   - IP-ASN,219117

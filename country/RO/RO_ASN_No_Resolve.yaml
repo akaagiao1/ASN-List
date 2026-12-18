@@ -1,6 +1,6 @@
 # RO 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:32
-# ASN: 947
+# 最后更新： CST 2026-12-19 04:55:56
+# ASN: 948
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -936,6 +936,7 @@ payload:
   - IP-ASN,216249,no-resolve
   - IP-ASN,216378,no-resolve
   - IP-ASN,216462,no-resolve
+  - IP-ASN,217795,no-resolve
   - IP-ASN,217826,no-resolve
   - IP-ASN,218135,no-resolve
   - IP-ASN,218228,no-resolve

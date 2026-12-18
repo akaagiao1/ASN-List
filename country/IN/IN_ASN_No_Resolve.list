@@ -1,6 +1,6 @@
 # IN 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:44:49
-# ASN: 3065
+# 最后更新： CST 2026-12-19 04:55:03
+# ASN: 3067
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2697,no-resolve
@@ -1348,6 +1348,7 @@ IP-ASN,136987,no-resolve
 IP-ASN,137000,no-resolve
 IP-ASN,137004,no-resolve
 IP-ASN,137035,no-resolve
+IP-ASN,137045,no-resolve
 IP-ASN,137076,no-resolve
 IP-ASN,137083,no-resolve
 IP-ASN,137084,no-resolve
@@ -3005,6 +3006,7 @@ IP-ASN,154935,no-resolve
 IP-ASN,154944,no-resolve
 IP-ASN,154947,no-resolve
 IP-ASN,154950,no-resolve
+IP-ASN,154955,no-resolve
 IP-ASN,154960,no-resolve
 IP-ASN,154961,no-resolve
 IP-ASN,154968,no-resolve

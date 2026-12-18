@@ -1,6 +1,6 @@
 # IR 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:43
-# ASN: 630
+# 最后更新： CST 2026-12-19 04:56:12
+# ASN: 631
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -617,6 +617,7 @@ payload:
   - IP-ASN,216205,no-resolve
   - IP-ASN,216344,no-resolve
   - IP-ASN,216417,no-resolve
+  - IP-ASN,217828,no-resolve
   - IP-ASN,218302,no-resolve
   - IP-ASN,218356,no-resolve
   - IP-ASN,218411,no-resolve

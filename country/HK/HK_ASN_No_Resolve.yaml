@@ -1,6 +1,6 @@
 # HK 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:30
-# ASN: 859
+# 最后更新： CST 2026-12-19 04:55:55
+# ASN: 861
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -471,6 +471,7 @@ payload:
   - IP-ASN,137913,no-resolve
   - IP-ASN,137918,no-resolve
   - IP-ASN,137927,no-resolve
+  - IP-ASN,137944,no-resolve
   - IP-ASN,137951,no-resolve
   - IP-ASN,137969,no-resolve
   - IP-ASN,137973,no-resolve
@@ -815,6 +816,7 @@ payload:
   - IP-ASN,216101,no-resolve
   - IP-ASN,216411,no-resolve
   - IP-ASN,216458,no-resolve
+  - IP-ASN,217796,no-resolve
   - IP-ASN,217919,no-resolve
   - IP-ASN,218158,no-resolve
   - IP-ASN,218174,no-resolve

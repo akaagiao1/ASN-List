@@ -1,6 +1,6 @@
 # CO 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:56:18
-# ASN: 453
+# 最后更新： CST 2026-12-20 04:08:33
+# ASN: 455
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -427,6 +427,7 @@ payload:
   - IP-ASN,274889,no-resolve
   - IP-ASN,274891,no-resolve
   - IP-ASN,274894,no-resolve
+  - IP-ASN,274896,no-resolve
   - IP-ASN,274914,no-resolve
   - IP-ASN,274926,no-resolve
   - IP-ASN,274934,no-resolve
@@ -442,6 +443,7 @@ payload:
   - IP-ASN,274975,no-resolve
   - IP-ASN,274982,no-resolve
   - IP-ASN,274983,no-resolve
+  - IP-ASN,274994,no-resolve
   - IP-ASN,275001,no-resolve
   - IP-ASN,275002,no-resolve
   - IP-ASN,275008,no-resolve

@@ -1,6 +1,6 @@
 # BD 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:55:46
-# ASN: 1628
+# 最后更新： CST 2026-12-20 04:08:06
+# ASN: 1629
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1103,6 +1103,7 @@ payload:
   - IP-ASN,148794,no-resolve
   - IP-ASN,148974,no-resolve
   - IP-ASN,148975,no-resolve
+  - IP-ASN,148978,no-resolve
   - IP-ASN,148986,no-resolve
   - IP-ASN,148988,no-resolve
   - IP-ASN,148993,no-resolve

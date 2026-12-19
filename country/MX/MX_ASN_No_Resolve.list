@@ -1,6 +1,6 @@
 # MX 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:56:14
-# ASN: 576
+# 最后更新： CST 2026-12-20 04:08:30
+# ASN: 577
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,278,no-resolve
@@ -47,6 +47,7 @@ IP-ASN,11136,no-resolve
 IP-ASN,11172,no-resolve
 IP-ASN,11519,no-resolve
 IP-ASN,11888,no-resolve
+IP-ASN,12146,no-resolve
 IP-ASN,13440,no-resolve
 IP-ASN,13579,no-resolve
 IP-ASN,13591,no-resolve

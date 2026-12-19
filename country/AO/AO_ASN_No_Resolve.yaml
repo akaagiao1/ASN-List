@@ -1,6 +1,6 @@
 # AO 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:56:31
-# ASN: 68
+# 最后更新： CST 2026-12-20 04:08:44
+# ASN: 69
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -72,3 +72,4 @@ payload:
   - IP-ASN,329695,no-resolve
   - IP-ASN,329782,no-resolve
   - IP-ASN,329810,no-resolve
+  - IP-ASN,329837,no-resolve

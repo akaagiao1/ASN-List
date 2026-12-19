@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:15:11
-# ASN: 19724
+# 最后更新： CST 2026-12-20 03:26:59
+# ASN: 19737
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1,no-resolve
@@ -2595,6 +2595,7 @@ IP-ASN,12228,no-resolve
 IP-ASN,12229,no-resolve
 IP-ASN,12230,no-resolve
 IP-ASN,12231,no-resolve
+IP-ASN,12232,no-resolve
 IP-ASN,12233,no-resolve
 IP-ASN,12234,no-resolve
 IP-ASN,12235,no-resolve
@@ -2632,6 +2633,7 @@ IP-ASN,13313,no-resolve
 IP-ASN,13314,no-resolve
 IP-ASN,13315,no-resolve
 IP-ASN,13317,no-resolve
+IP-ASN,13321,no-resolve
 IP-ASN,13322,no-resolve
 IP-ASN,13324,no-resolve
 IP-ASN,13325,no-resolve
@@ -13813,7 +13815,10 @@ IP-ASN,216357,no-resolve
 IP-ASN,216435,no-resolve
 IP-ASN,216475,no-resolve
 IP-ASN,217827,no-resolve
+IP-ASN,217879,no-resolve
+IP-ASN,217891,no-resolve
 IP-ASN,217892,no-resolve
+IP-ASN,217898,no-resolve
 IP-ASN,217908,no-resolve
 IP-ASN,217918,no-resolve
 IP-ASN,217955,no-resolve
@@ -15988,6 +15993,7 @@ IP-ASN,396546,no-resolve
 IP-ASN,396547,no-resolve
 IP-ASN,396549,no-resolve
 IP-ASN,396550,no-resolve
+IP-ASN,396551,no-resolve
 IP-ASN,396555,no-resolve
 IP-ASN,396560,no-resolve
 IP-ASN,396563,no-resolve
@@ -16003,6 +16009,7 @@ IP-ASN,396604,no-resolve
 IP-ASN,396608,no-resolve
 IP-ASN,396610,no-resolve
 IP-ASN,396615,no-resolve
+IP-ASN,396618,no-resolve
 IP-ASN,396619,no-resolve
 IP-ASN,396620,no-resolve
 IP-ASN,396621,no-resolve
@@ -18788,6 +18795,7 @@ IP-ASN,401368,no-resolve
 IP-ASN,401369,no-resolve
 IP-ASN,401370,no-resolve
 IP-ASN,401371,no-resolve
+IP-ASN,401372,no-resolve
 IP-ASN,401373,no-resolve
 IP-ASN,401374,no-resolve
 IP-ASN,401375,no-resolve
@@ -19594,6 +19602,7 @@ IP-ASN,402908,no-resolve
 IP-ASN,402909,no-resolve
 IP-ASN,402910,no-resolve
 IP-ASN,402913,no-resolve
+IP-ASN,402914,no-resolve
 IP-ASN,402916,no-resolve
 IP-ASN,402918,no-resolve
 IP-ASN,402921,no-resolve
@@ -19615,6 +19624,7 @@ IP-ASN,402948,no-resolve
 IP-ASN,402950,no-resolve
 IP-ASN,402952,no-resolve
 IP-ASN,402953,no-resolve
+IP-ASN,402955,no-resolve
 IP-ASN,402956,no-resolve
 IP-ASN,402960,no-resolve
 IP-ASN,402963,no-resolve
@@ -19633,6 +19643,7 @@ IP-ASN,402996,no-resolve
 IP-ASN,402999,no-resolve
 IP-ASN,403001,no-resolve
 IP-ASN,403003,no-resolve
+IP-ASN,403005,no-resolve
 IP-ASN,403008,no-resolve
 IP-ASN,403010,no-resolve
 IP-ASN,403016,no-resolve
@@ -19686,6 +19697,7 @@ IP-ASN,403156,no-resolve
 IP-ASN,403157,no-resolve
 IP-ASN,403159,no-resolve
 IP-ASN,403161,no-resolve
+IP-ASN,403162,no-resolve
 IP-ASN,403164,no-resolve
 IP-ASN,403165,no-resolve
 IP-ASN,403166,no-resolve
@@ -19700,6 +19712,7 @@ IP-ASN,403193,no-resolve
 IP-ASN,403199,no-resolve
 IP-ASN,403201,no-resolve
 IP-ASN,403202,no-resolve
+IP-ASN,403212,no-resolve
 IP-ASN,403218,no-resolve
 IP-ASN,403222,no-resolve
 IP-ASN,403223,no-resolve

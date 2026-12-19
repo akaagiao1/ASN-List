@@ -1,6 +1,6 @@
 # DE 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:55:24
-# ASN: 2699
+# 最后更新： CST 2026-12-20 04:07:45
+# ASN: 2700
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1828,6 +1828,7 @@ payload:
   - IP-ASN,205666,no-resolve
   - IP-ASN,205675,no-resolve
   - IP-ASN,205691,no-resolve
+  - IP-ASN,205700,no-resolve
   - IP-ASN,205703,no-resolve
   - IP-ASN,205740,no-resolve
   - IP-ASN,205741,no-resolve

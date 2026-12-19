@@ -1,6 +1,6 @@
 # BG 的 ASN 信息
-# 最后更新： CST 2026-12-19 04:56:12
-# ASN: 696
+# 最后更新： CST 2026-12-20 04:08:28
+# ASN: 697
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -578,6 +578,7 @@ payload:
   - IP-ASN,206645,no-resolve
   - IP-ASN,206755,no-resolve
   - IP-ASN,206796,no-resolve
+  - IP-ASN,206858,no-resolve
   - IP-ASN,206935,no-resolve
   - IP-ASN,207094,no-resolve
   - IP-ASN,207144,no-resolve

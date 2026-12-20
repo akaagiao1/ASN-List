@@ -1,6 +1,6 @@
 # ID 的 ASN 信息
-# 最后更新： CST 2026-12-20 04:07:41
-# ASN: 3071
+# 最后更新： CST 2026-12-21 04:18:18
+# ASN: 3074
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3382,no-resolve
@@ -756,6 +756,7 @@ IP-ASN,135483,no-resolve
 IP-ASN,135485,no-resolve
 IP-ASN,135487,no-resolve
 IP-ASN,135488,no-resolve
+IP-ASN,135510,no-resolve
 IP-ASN,135610,no-resolve
 IP-ASN,135636,no-resolve
 IP-ASN,135649,no-resolve
@@ -2942,6 +2943,7 @@ IP-ASN,154798,no-resolve
 IP-ASN,154802,no-resolve
 IP-ASN,154804,no-resolve
 IP-ASN,154812,no-resolve
+IP-ASN,154818,no-resolve
 IP-ASN,154819,no-resolve
 IP-ASN,154830,no-resolve
 IP-ASN,154833,no-resolve
@@ -3019,6 +3021,7 @@ IP-ASN,155095,no-resolve
 IP-ASN,155100,no-resolve
 IP-ASN,155107,no-resolve
 IP-ASN,155111,no-resolve
+IP-ASN,155122,no-resolve
 IP-ASN,155124,no-resolve
 IP-ASN,155127,no-resolve
 IP-ASN,155134,no-resolve

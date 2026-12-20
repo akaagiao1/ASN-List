@@ -1,6 +1,6 @@
 # PE 的 ASN 信息
-# 最后更新： CST 2026-12-20 04:08:40
-# ASN: 203
+# 最后更新： CST 2026-12-21 04:18:56
+# ASN: 204
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3132,no-resolve
@@ -206,3 +206,4 @@ IP-ASN,274962,no-resolve
 IP-ASN,274972,no-resolve
 IP-ASN,274976,no-resolve
 IP-ASN,275014,no-resolve
+IP-ASN,275107,no-resolve

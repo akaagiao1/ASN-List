@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-12-20 03:26:59
-# ASN: 19737
+# 最后更新： CST 2026-12-21 03:43:22
+# ASN: 19747
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1,no-resolve
@@ -8090,6 +8090,7 @@ IP-ASN,30184,no-resolve
 IP-ASN,30185,no-resolve
 IP-ASN,30187,no-resolve
 IP-ASN,30188,no-resolve
+IP-ASN,30190,no-resolve
 IP-ASN,30192,no-resolve
 IP-ASN,30193,no-resolve
 IP-ASN,30196,no-resolve
@@ -9651,6 +9652,7 @@ IP-ASN,36025,no-resolve
 IP-ASN,36026,no-resolve
 IP-ASN,36027,no-resolve
 IP-ASN,36028,no-resolve
+IP-ASN,36029,no-resolve
 IP-ASN,36032,no-resolve
 IP-ASN,36033,no-resolve
 IP-ASN,36035,no-resolve
@@ -13267,6 +13269,7 @@ IP-ASN,63369,no-resolve
 IP-ASN,63370,no-resolve
 IP-ASN,63371,no-resolve
 IP-ASN,63374,no-resolve
+IP-ASN,63375,no-resolve
 IP-ASN,63376,no-resolve
 IP-ASN,63377,no-resolve
 IP-ASN,63378,no-resolve
@@ -13606,6 +13609,7 @@ IP-ASN,205993,no-resolve
 IP-ASN,206070,no-resolve
 IP-ASN,206081,no-resolve
 IP-ASN,206100,no-resolve
+IP-ASN,206116,no-resolve
 IP-ASN,206142,no-resolve
 IP-ASN,206193,no-resolve
 IP-ASN,206216,no-resolve
@@ -13815,6 +13819,7 @@ IP-ASN,216357,no-resolve
 IP-ASN,216435,no-resolve
 IP-ASN,216475,no-resolve
 IP-ASN,217827,no-resolve
+IP-ASN,217877,no-resolve
 IP-ASN,217879,no-resolve
 IP-ASN,217891,no-resolve
 IP-ASN,217892,no-resolve
@@ -16001,6 +16006,7 @@ IP-ASN,396566,no-resolve
 IP-ASN,396567,no-resolve
 IP-ASN,396576,no-resolve
 IP-ASN,396583,no-resolve
+IP-ASN,396591,no-resolve
 IP-ASN,396595,no-resolve
 IP-ASN,396599,no-resolve
 IP-ASN,396600,no-resolve
@@ -17752,6 +17758,7 @@ IP-ASN,399639,no-resolve
 IP-ASN,399640,no-resolve
 IP-ASN,399641,no-resolve
 IP-ASN,399643,no-resolve
+IP-ASN,399645,no-resolve
 IP-ASN,399646,no-resolve
 IP-ASN,399647,no-resolve
 IP-ASN,399651,no-resolve
@@ -18192,6 +18199,7 @@ IP-ASN,400346,no-resolve
 IP-ASN,400347,no-resolve
 IP-ASN,400348,no-resolve
 IP-ASN,400349,no-resolve
+IP-ASN,400350,no-resolve
 IP-ASN,400351,no-resolve
 IP-ASN,400352,no-resolve
 IP-ASN,400355,no-resolve
@@ -19244,6 +19252,7 @@ IP-ASN,402148,no-resolve
 IP-ASN,402149,no-resolve
 IP-ASN,402151,no-resolve
 IP-ASN,402153,no-resolve
+IP-ASN,402154,no-resolve
 IP-ASN,402156,no-resolve
 IP-ASN,402157,no-resolve
 IP-ASN,402158,no-resolve
@@ -19537,6 +19546,7 @@ IP-ASN,402744,no-resolve
 IP-ASN,402746,no-resolve
 IP-ASN,402748,no-resolve
 IP-ASN,402749,no-resolve
+IP-ASN,402750,no-resolve
 IP-ASN,402760,no-resolve
 IP-ASN,402761,no-resolve
 IP-ASN,402762,no-resolve

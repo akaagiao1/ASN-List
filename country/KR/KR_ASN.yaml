@@ -1,6 +1,6 @@
 # KR 的 ASN 信息
-# 最后更新： CST 2026-12-21 04:18:45
-# ASN: 902
+# 最后更新： CST 2026-12-23 05:47:52
+# ASN: 904
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -588,6 +588,7 @@ payload:
   - IP-ASN,38660
   - IP-ASN,38661
   - IP-ASN,38663
+  - IP-ASN,38664
   - IP-ASN,38667
   - IP-ASN,38668
   - IP-ASN,38669
@@ -688,6 +689,7 @@ payload:
   - IP-ASN,46010
   - IP-ASN,46011
   - IP-ASN,46012
+  - IP-ASN,53388
   - IP-ASN,55584
   - IP-ASN,55585
   - IP-ASN,55586

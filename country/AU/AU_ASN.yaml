@@ -1,6 +1,6 @@
 # AU 的 ASN 信息
-# 最后更新： CST 2026-12-21 04:18:26
-# ASN: 1746
+# 最后更新： CST 2026-12-23 05:47:32
+# ASN: 1748
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -498,6 +498,7 @@ payload:
   - IP-ASN,55920
   - IP-ASN,55923
   - IP-ASN,55924
+  - IP-ASN,55934
   - IP-ASN,56026
   - IP-ASN,56035
   - IP-ASN,56037
@@ -1112,6 +1113,7 @@ payload:
   - IP-ASN,137070
   - IP-ASN,137071
   - IP-ASN,137073
+  - IP-ASN,137077
   - IP-ASN,137079
   - IP-ASN,137081
   - IP-ASN,137188

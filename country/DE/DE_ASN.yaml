@@ -1,6 +1,6 @@
 # DE 的 ASN 信息
-# 最后更新： CST 2026-12-21 04:18:21
-# ASN: 2702
+# 最后更新： CST 2026-12-23 05:47:27
+# ASN: 2704
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -2602,6 +2602,7 @@ payload:
   - IP-ASN,217789
   - IP-ASN,217825
   - IP-ASN,217875
+  - IP-ASN,217880
   - IP-ASN,217922
   - IP-ASN,217997
   - IP-ASN,218039
@@ -2629,6 +2630,7 @@ payload:
   - IP-ASN,218277
   - IP-ASN,218279
   - IP-ASN,218285
+  - IP-ASN,218333
   - IP-ASN,218338
   - IP-ASN,218370
   - IP-ASN,218373

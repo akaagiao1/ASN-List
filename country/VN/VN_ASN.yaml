@@ -1,6 +1,6 @@
 # VN 的 ASN 信息
-# 最后更新： CST 2026-12-21 04:18:49
-# ASN: 569
+# 最后更新： CST 2026-12-23 05:47:56
+# ASN: 571
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -465,6 +465,7 @@ payload:
   - IP-ASN,151930
   - IP-ASN,151938
   - IP-ASN,151942
+  - IP-ASN,151946
   - IP-ASN,152933
   - IP-ASN,152934
   - IP-ASN,152935
@@ -566,6 +567,7 @@ payload:
   - IP-ASN,154806
   - IP-ASN,154807
   - IP-ASN,154814
+  - IP-ASN,154875
   - IP-ASN,199890
   - IP-ASN,200250
   - IP-ASN,202602

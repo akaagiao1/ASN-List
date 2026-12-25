@@ -1,6 +1,6 @@
 # IN 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:13
-# ASN: 3070
+# 最后更新： CST 2026-12-26 05:38:41
+# ASN: 3074
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2697,no-resolve
@@ -319,6 +319,7 @@ IP-ASN,58758,no-resolve
 IP-ASN,58759,no-resolve
 IP-ASN,58762,no-resolve
 IP-ASN,58763,no-resolve
+IP-ASN,58764,no-resolve
 IP-ASN,58765,no-resolve
 IP-ASN,58872,no-resolve
 IP-ASN,58875,no-resolve
@@ -2894,6 +2895,7 @@ IP-ASN,154110,no-resolve
 IP-ASN,154111,no-resolve
 IP-ASN,154113,no-resolve
 IP-ASN,154115,no-resolve
+IP-ASN,154116,no-resolve
 IP-ASN,154130,no-resolve
 IP-ASN,154133,no-resolve
 IP-ASN,154136,no-resolve
@@ -2996,6 +2998,7 @@ IP-ASN,154813,no-resolve
 IP-ASN,154835,no-resolve
 IP-ASN,154837,no-resolve
 IP-ASN,154846,no-resolve
+IP-ASN,154862,no-resolve
 IP-ASN,154871,no-resolve
 IP-ASN,154893,no-resolve
 IP-ASN,154907,no-resolve
@@ -3014,6 +3017,7 @@ IP-ASN,154969,no-resolve
 IP-ASN,154975,no-resolve
 IP-ASN,154976,no-resolve
 IP-ASN,154978,no-resolve
+IP-ASN,154997,no-resolve
 IP-ASN,155040,no-resolve
 IP-ASN,155042,no-resolve
 IP-ASN,155045,no-resolve

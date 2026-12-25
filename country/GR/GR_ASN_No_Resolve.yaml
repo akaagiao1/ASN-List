@@ -1,6 +1,6 @@
 # GR 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:48:02
-# ASN: 238
+# 最后更新： CST 2026-12-26 05:39:46
+# ASN: 239
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -61,6 +61,7 @@ payload:
   - IP-ASN,29241,no-resolve
   - IP-ASN,29247,no-resolve
   - IP-ASN,29353,no-resolve
+  - IP-ASN,29529,no-resolve
   - IP-ASN,30850,no-resolve
   - IP-ASN,31563,no-resolve
   - IP-ASN,31579,no-resolve

@@ -1,6 +1,6 @@
 # NL 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:43
-# ASN: 1167
+# 最后更新： CST 2026-12-26 05:39:20
+# ASN: 1168
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,286,no-resolve
@@ -1133,6 +1133,7 @@ IP-ASN,216455,no-resolve
 IP-ASN,216456,no-resolve
 IP-ASN,217807,no-resolve
 IP-ASN,217872,no-resolve
+IP-ASN,217920,no-resolve
 IP-ASN,218068,no-resolve
 IP-ASN,218094,no-resolve
 IP-ASN,218101,no-resolve

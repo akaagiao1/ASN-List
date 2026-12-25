@@ -1,6 +1,6 @@
 # EE 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:48:02
-# ASN: 196
+# 最后更新： CST 2026-12-26 05:39:47
+# ASN: 199
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2586,no-resolve
@@ -50,6 +50,7 @@ IP-ASN,47294,no-resolve
 IP-ASN,47525,no-resolve
 IP-ASN,47713,no-resolve
 IP-ASN,47736,no-resolve
+IP-ASN,48031,no-resolve
 IP-ASN,48539,no-resolve
 IP-ASN,49191,no-resolve
 IP-ASN,49604,no-resolve
@@ -111,6 +112,7 @@ IP-ASN,202413,no-resolve
 IP-ASN,202480,no-resolve
 IP-ASN,202635,no-resolve
 IP-ASN,202652,no-resolve
+IP-ASN,202656,no-resolve
 IP-ASN,202759,no-resolve
 IP-ASN,202952,no-resolve
 IP-ASN,203021,no-resolve
@@ -166,6 +168,7 @@ IP-ASN,211156,no-resolve
 IP-ASN,211328,no-resolve
 IP-ASN,211451,no-resolve
 IP-ASN,211494,no-resolve
+IP-ASN,211924,no-resolve
 IP-ASN,213172,no-resolve
 IP-ASN,213267,no-resolve
 IP-ASN,213410,no-resolve

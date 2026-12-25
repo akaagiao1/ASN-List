@@ -1,6 +1,6 @@
 # BD 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:42
-# ASN: 1630
+# 最后更新： CST 2026-12-26 05:39:18
+# ASN: 1633
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,7565,no-resolve
@@ -1624,6 +1624,8 @@ IP-ASN,155037,no-resolve
 IP-ASN,155051,no-resolve
 IP-ASN,155053,no-resolve
 IP-ASN,155061,no-resolve
+IP-ASN,155097,no-resolve
+IP-ASN,155104,no-resolve
 IP-ASN,155117,no-resolve
 IP-ASN,155128,no-resolve
 IP-ASN,155130,no-resolve
@@ -1632,4 +1634,5 @@ IP-ASN,155140,no-resolve
 IP-ASN,155141,no-resolve
 IP-ASN,155156,no-resolve
 IP-ASN,155172,no-resolve
+IP-ASN,155214,no-resolve
 IP-ASN,203915,no-resolve

@@ -1,6 +1,6 @@
 # BR 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:46:32
-# ASN: 8957
+# 最后更新： CST 2026-12-26 05:37:53
+# ASN: 8961
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1296,6 +1296,7 @@ payload:
   - IP-ASN,214769,no-resolve
   - IP-ASN,216089,no-resolve
   - IP-ASN,216191,no-resolve
+  - IP-ASN,217802,no-resolve
   - IP-ASN,217852,no-resolve
   - IP-ASN,218267,no-resolve
   - IP-ASN,218337,no-resolve
@@ -7041,6 +7042,7 @@ payload:
   - IP-ASN,271119,no-resolve
   - IP-ASN,271120,no-resolve
   - IP-ASN,271121,no-resolve
+  - IP-ASN,271122,no-resolve
   - IP-ASN,271124,no-resolve
   - IP-ASN,271125,no-resolve
   - IP-ASN,271126,no-resolve
@@ -7806,6 +7808,7 @@ payload:
   - IP-ASN,272568,no-resolve
   - IP-ASN,272569,no-resolve
   - IP-ASN,272570,no-resolve
+  - IP-ASN,272572,no-resolve
   - IP-ASN,272573,no-resolve
   - IP-ASN,272575,no-resolve
   - IP-ASN,272576,no-resolve
@@ -8751,6 +8754,7 @@ payload:
   - IP-ASN,275317,no-resolve
   - IP-ASN,275318,no-resolve
   - IP-ASN,275321,no-resolve
+  - IP-ASN,275323,no-resolve
   - IP-ASN,275325,no-resolve
   - IP-ASN,275326,no-resolve
   - IP-ASN,275329,no-resolve

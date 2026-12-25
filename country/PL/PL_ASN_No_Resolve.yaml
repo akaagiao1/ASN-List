@@ -1,6 +1,6 @@
 # PL 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:34
-# ASN: 2202
+# 最后更新： CST 2026-12-26 05:39:08
+# ASN: 2204
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -227,6 +227,7 @@ payload:
   - IP-ASN,30838,no-resolve
   - IP-ASN,30851,no-resolve
   - IP-ASN,30884,no-resolve
+  - IP-ASN,30887,no-resolve
   - IP-ASN,30923,no-resolve
   - IP-ASN,30975,no-resolve
   - IP-ASN,31026,no-resolve
@@ -754,6 +755,7 @@ payload:
   - IP-ASN,50086,no-resolve
   - IP-ASN,50095,no-resolve
   - IP-ASN,50101,no-resolve
+  - IP-ASN,50116,no-resolve
   - IP-ASN,50121,no-resolve
   - IP-ASN,50153,no-resolve
   - IP-ASN,50188,no-resolve

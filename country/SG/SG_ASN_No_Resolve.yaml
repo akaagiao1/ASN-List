@@ -1,6 +1,6 @@
 # SG 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:59
-# ASN: 483
+# 最后更新： CST 2026-12-26 05:39:41
+# ASN: 484
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -38,6 +38,7 @@ payload:
   - IP-ASN,9649,no-resolve
   - IP-ASN,9656,no-resolve
   - IP-ASN,9664,no-resolve
+  - IP-ASN,9748,no-resolve
   - IP-ASN,9798,no-resolve
   - IP-ASN,9827,no-resolve
   - IP-ASN,9874,no-resolve

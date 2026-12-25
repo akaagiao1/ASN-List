@@ -1,6 +1,6 @@
 # DK 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:48:00
-# ASN: 357
+# 最后更新： CST 2026-12-26 05:39:43
+# ASN: 358
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,692,no-resolve
@@ -355,6 +355,7 @@ IP-ASN,216298,no-resolve
 IP-ASN,216313,no-resolve
 IP-ASN,216393,no-resolve
 IP-ASN,216433,no-resolve
+IP-ASN,217745,no-resolve
 IP-ASN,218707,no-resolve
 IP-ASN,218723,no-resolve
 IP-ASN,219039,no-resolve

@@ -1,6 +1,6 @@
 # IT 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:46
-# ASN: 1148
+# 最后更新： CST 2026-12-26 05:39:23
+# ASN: 1149
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,137,no-resolve
@@ -501,6 +501,7 @@ IP-ASN,60989,no-resolve
 IP-ASN,61000,no-resolve
 IP-ASN,61079,no-resolve
 IP-ASN,61315,no-resolve
+IP-ASN,61968,no-resolve
 IP-ASN,62007,no-resolve
 IP-ASN,62009,no-resolve
 IP-ASN,62054,no-resolve

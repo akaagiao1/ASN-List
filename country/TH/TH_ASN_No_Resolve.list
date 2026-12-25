@@ -1,6 +1,6 @@
 # TH 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:59
-# ASN: 482
+# 最后更新： CST 2026-12-26 05:39:42
+# ASN: 483
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3836,no-resolve
@@ -477,6 +477,7 @@ IP-ASN,154731,no-resolve
 IP-ASN,154803,no-resolve
 IP-ASN,199884,no-resolve
 IP-ASN,200181,no-resolve
+IP-ASN,201288,no-resolve
 IP-ASN,202828,no-resolve
 IP-ASN,205977,no-resolve
 IP-ASN,215748,no-resolve

@@ -1,6 +1,6 @@
 # JP 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:50
-# ASN: 772
+# 最后更新： CST 2026-12-26 05:39:29
+# ASN: 773
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,173,no-resolve
@@ -723,6 +723,7 @@ IP-ASN,151377,no-resolve
 IP-ASN,151378,no-resolve
 IP-ASN,151379,no-resolve
 IP-ASN,151380,no-resolve
+IP-ASN,151382,no-resolve
 IP-ASN,151383,no-resolve
 IP-ASN,151385,no-resolve
 IP-ASN,151386,no-resolve

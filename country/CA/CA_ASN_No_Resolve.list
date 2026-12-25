@@ -1,6 +1,6 @@
 # CA 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:47:36
-# ASN: 1704
+# 最后更新： CST 2026-12-26 05:39:11
+# ASN: 1706
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,239,no-resolve
@@ -246,7 +246,6 @@ IP-ASN,14116,no-resolve
 IP-ASN,14118,no-resolve
 IP-ASN,14150,no-resolve
 IP-ASN,14152,no-resolve
-IP-ASN,14190,no-resolve
 IP-ASN,14214,no-resolve
 IP-ASN,14217,no-resolve
 IP-ASN,14240,no-resolve
@@ -515,6 +514,7 @@ IP-ASN,23471,no-resolve
 IP-ASN,23498,no-resolve
 IP-ASN,23523,no-resolve
 IP-ASN,24700,no-resolve
+IP-ASN,25616,no-resolve
 IP-ASN,25626,no-resolve
 IP-ASN,25635,no-resolve
 IP-ASN,25636,no-resolve
@@ -1182,6 +1182,7 @@ IP-ASN,214681,no-resolve
 IP-ASN,215251,no-resolve
 IP-ASN,216340,no-resolve
 IP-ASN,216391,no-resolve
+IP-ASN,217738,no-resolve
 IP-ASN,217930,no-resolve
 IP-ASN,218034,no-resolve
 IP-ASN,218152,no-resolve
@@ -1682,6 +1683,7 @@ IP-ASN,402548,no-resolve
 IP-ASN,402554,no-resolve
 IP-ASN,402558,no-resolve
 IP-ASN,402559,no-resolve
+IP-ASN,402595,no-resolve
 IP-ASN,402620,no-resolve
 IP-ASN,402625,no-resolve
 IP-ASN,402636,no-resolve

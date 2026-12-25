@@ -1,6 +1,6 @@
 # BR 的 ASN 信息
-# 最后更新： CST 2026-12-23 05:46:32
-# ASN: 8957
+# 最后更新： CST 2026-12-26 05:37:53
+# ASN: 8961
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1296,6 +1296,7 @@ payload:
   - IP-ASN,214769
   - IP-ASN,216089
   - IP-ASN,216191
+  - IP-ASN,217802
   - IP-ASN,217852
   - IP-ASN,218267
   - IP-ASN,218337
@@ -7041,6 +7042,7 @@ payload:
   - IP-ASN,271119
   - IP-ASN,271120
   - IP-ASN,271121
+  - IP-ASN,271122
   - IP-ASN,271124
   - IP-ASN,271125
   - IP-ASN,271126
@@ -7806,6 +7808,7 @@ payload:
   - IP-ASN,272568
   - IP-ASN,272569
   - IP-ASN,272570
+  - IP-ASN,272572
   - IP-ASN,272573
   - IP-ASN,272575
   - IP-ASN,272576
@@ -8751,6 +8754,7 @@ payload:
   - IP-ASN,275317
   - IP-ASN,275318
   - IP-ASN,275321
+  - IP-ASN,275323
   - IP-ASN,275325
   - IP-ASN,275326
   - IP-ASN,275329

@@ -1,6 +1,6 @@
 # CA 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:11
-# ASN: 1706
+# 最后更新： CST 2026-12-28 04:56:21
+# ASN: 1708
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,239,no-resolve
@@ -203,6 +203,7 @@ IP-ASN,12059,no-resolve
 IP-ASN,12093,no-resolve
 IP-ASN,12109,no-resolve
 IP-ASN,12132,no-resolve
+IP-ASN,12202,no-resolve
 IP-ASN,12212,no-resolve
 IP-ASN,12989,no-resolve
 IP-ASN,13319,no-resolve
@@ -1709,3 +1710,4 @@ IP-ASN,403133,no-resolve
 IP-ASN,403152,no-resolve
 IP-ASN,403191,no-resolve
 IP-ASN,403291,no-resolve
+IP-ASN,403360,no-resolve

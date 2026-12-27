@@ -1,6 +1,6 @@
 # CR 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:50
-# ASN: 87
+# 最后更新： CST 2026-12-28 04:57:00
+# ASN: 88
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3790,no-resolve
@@ -24,6 +24,7 @@ IP-ASN,52423,no-resolve
 IP-ASN,52429,no-resolve
 IP-ASN,52463,no-resolve
 IP-ASN,52470,no-resolve
+IP-ASN,61462,no-resolve
 IP-ASN,61464,no-resolve
 IP-ASN,61479,no-resolve
 IP-ASN,197789,no-resolve

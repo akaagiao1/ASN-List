@@ -1,6 +1,6 @@
 # PK 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:44
-# ASN: 325
+# 最后更新： CST 2026-12-28 04:56:53
+# ASN: 327
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,4661,no-resolve
@@ -166,6 +166,7 @@ IP-ASN,139067,no-resolve
 IP-ASN,139087,no-resolve
 IP-ASN,139088,no-resolve
 IP-ASN,139215,no-resolve
+IP-ASN,139219,no-resolve
 IP-ASN,139292,no-resolve
 IP-ASN,139302,no-resolve
 IP-ASN,139351,no-resolve
@@ -266,6 +267,7 @@ IP-ASN,150775,no-resolve
 IP-ASN,150790,no-resolve
 IP-ASN,150809,no-resolve
 IP-ASN,151048,no-resolve
+IP-ASN,151051,no-resolve
 IP-ASN,151189,no-resolve
 IP-ASN,151330,no-resolve
 IP-ASN,151333,no-resolve

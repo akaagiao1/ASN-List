@@ -1,6 +1,6 @@
 # FR 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:16
-# ASN: 1582
+# 最后更新： CST 2026-12-28 04:56:26
+# ASN: 1583
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,775,no-resolve
@@ -1534,6 +1534,7 @@ IP-ASN,216428,no-resolve
 IP-ASN,216430,no-resolve
 IP-ASN,216438,no-resolve
 IP-ASN,216443,no-resolve
+IP-ASN,217702,no-resolve
 IP-ASN,217758,no-resolve
 IP-ASN,217763,no-resolve
 IP-ASN,217773,no-resolve

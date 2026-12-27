@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:38:17
-# ASN: 5275
+# 最后更新： CST 2026-12-28 04:55:21
+# ASN: 5277
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -5203,6 +5203,7 @@ payload:
   - IP-ASN,212237
   - IP-ASN,212371
   - IP-ASN,212532
+  - IP-ASN,212690
   - IP-ASN,212793
   - IP-ASN,212982
   - IP-ASN,212985
@@ -5247,6 +5248,7 @@ payload:
   - IP-ASN,216173
   - IP-ASN,216224
   - IP-ASN,216299
+  - IP-ASN,217694
   - IP-ASN,217728
   - IP-ASN,217748
   - IP-ASN,217849

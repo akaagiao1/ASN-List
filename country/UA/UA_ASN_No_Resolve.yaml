@@ -1,6 +1,6 @@
 # UA 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:14
-# ASN: 1621
+# 最后更新： CST 2026-12-28 04:56:24
+# ASN: 1622
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -1605,6 +1605,7 @@ payload:
   - IP-ASN,216291,no-resolve
   - IP-ASN,216386,no-resolve
   - IP-ASN,217726,no-resolve
+  - IP-ASN,217749,no-resolve
   - IP-ASN,218019,no-resolve
   - IP-ASN,218127,no-resolve
   - IP-ASN,218150,no-resolve

@@ -1,6 +1,6 @@
 # MM 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:49
-# ASN: 134
+# 最后更新： CST 2026-12-28 04:56:59
+# ASN: 135
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,9988,no-resolve
@@ -137,3 +137,4 @@ IP-ASN,154020,no-resolve
 IP-ASN,154481,no-resolve
 IP-ASN,154831,no-resolve
 IP-ASN,154860,no-resolve
+IP-ASN,155186,no-resolve

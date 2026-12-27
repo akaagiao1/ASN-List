@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:01:00
-# ASN: 19775
+# 最后更新： CST 2026-12-28 04:17:18
+# ASN: 19786
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -7325,6 +7325,7 @@ payload:
   - IP-ASN,26763,no-resolve
   - IP-ASN,26764,no-resolve
   - IP-ASN,26765,no-resolve
+  - IP-ASN,26766,no-resolve
   - IP-ASN,26767,no-resolve
   - IP-ASN,26768,no-resolve
   - IP-ASN,26769,no-resolve
@@ -10665,6 +10666,7 @@ payload:
   - IP-ASN,40729,no-resolve
   - IP-ASN,40731,no-resolve
   - IP-ASN,40732,no-resolve
+  - IP-ASN,40733,no-resolve
   - IP-ASN,40734,no-resolve
   - IP-ASN,40735,no-resolve
   - IP-ASN,40736,no-resolve
@@ -13606,6 +13608,7 @@ payload:
   - IP-ASN,205484,no-resolve
   - IP-ASN,205488,no-resolve
   - IP-ASN,205602,no-resolve
+  - IP-ASN,205609,no-resolve
   - IP-ASN,205655,no-resolve
   - IP-ASN,205712,no-resolve
   - IP-ASN,205759,no-resolve
@@ -13828,7 +13831,9 @@ payload:
   - IP-ASN,216357,no-resolve
   - IP-ASN,216435,no-resolve
   - IP-ASN,216475,no-resolve
+  - IP-ASN,217718,no-resolve
   - IP-ASN,217766,no-resolve
+  - IP-ASN,217770,no-resolve
   - IP-ASN,217779,no-resolve
   - IP-ASN,217827,no-resolve
   - IP-ASN,217877,no-resolve
@@ -18672,6 +18677,7 @@ payload:
   - IP-ASN,401100,no-resolve
   - IP-ASN,401102,no-resolve
   - IP-ASN,401106,no-resolve
+  - IP-ASN,401107,no-resolve
   - IP-ASN,401108,no-resolve
   - IP-ASN,401111,no-resolve
   - IP-ASN,401113,no-resolve
@@ -19242,6 +19248,7 @@ payload:
   - IP-ASN,402096,no-resolve
   - IP-ASN,402097,no-resolve
   - IP-ASN,402101,no-resolve
+  - IP-ASN,402102,no-resolve
   - IP-ASN,402106,no-resolve
   - IP-ASN,402107,no-resolve
   - IP-ASN,402114,no-resolve
@@ -19494,6 +19501,7 @@ payload:
   - IP-ASN,402587,no-resolve
   - IP-ASN,402591,no-resolve
   - IP-ASN,402592,no-resolve
+  - IP-ASN,402593,no-resolve
   - IP-ASN,402597,no-resolve
   - IP-ASN,402600,no-resolve
   - IP-ASN,402602,no-resolve
@@ -19725,6 +19733,7 @@ payload:
   - IP-ASN,403147,no-resolve
   - IP-ASN,403151,no-resolve
   - IP-ASN,403153,no-resolve
+  - IP-ASN,403154,no-resolve
   - IP-ASN,403156,no-resolve
   - IP-ASN,403157,no-resolve
   - IP-ASN,403159,no-resolve
@@ -19744,6 +19753,7 @@ payload:
   - IP-ASN,403199,no-resolve
   - IP-ASN,403201,no-resolve
   - IP-ASN,403202,no-resolve
+  - IP-ASN,403208,no-resolve
   - IP-ASN,403212,no-resolve
   - IP-ASN,403218,no-resolve
   - IP-ASN,403222,no-resolve
@@ -19764,6 +19774,7 @@ payload:
   - IP-ASN,403274,no-resolve
   - IP-ASN,403280,no-resolve
   - IP-ASN,403284,no-resolve
+  - IP-ASN,403289,no-resolve
   - IP-ASN,403293,no-resolve
   - IP-ASN,403297,no-resolve
   - IP-ASN,403301,no-resolve

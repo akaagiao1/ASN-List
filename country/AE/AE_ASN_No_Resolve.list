@@ -1,6 +1,6 @@
 # AE 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:49
-# ASN: 179
+# 最后更新： CST 2026-12-28 04:56:58
+# ASN: 181
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,5384,no-resolve
@@ -164,6 +164,8 @@ IP-ASN,216071,no-resolve
 IP-ASN,216154,no-resolve
 IP-ASN,216194,no-resolve
 IP-ASN,216382,no-resolve
+IP-ASN,217781,no-resolve
+IP-ASN,217794,no-resolve
 IP-ASN,217910,no-resolve
 IP-ASN,217987,no-resolve
 IP-ASN,218138,no-resolve

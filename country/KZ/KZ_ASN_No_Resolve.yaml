@@ -1,6 +1,6 @@
 # KZ 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:48
-# ASN: 234
+# 最后更新： CST 2026-12-28 04:56:57
+# ASN: 235
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -131,6 +131,7 @@ payload:
   - IP-ASN,203530,no-resolve
   - IP-ASN,203534,no-resolve
   - IP-ASN,203886,no-resolve
+  - IP-ASN,203911,no-resolve
   - IP-ASN,204427,no-resolve
   - IP-ASN,204514,no-resolve
   - IP-ASN,204706,no-resolve

@@ -1,6 +1,6 @@
 # CA 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:39:11
-# ASN: 1706
+# 最后更新： CST 2026-12-28 04:56:21
+# ASN: 1708
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -204,6 +204,7 @@ payload:
   - IP-ASN,12093
   - IP-ASN,12109
   - IP-ASN,12132
+  - IP-ASN,12202
   - IP-ASN,12212
   - IP-ASN,12989
   - IP-ASN,13319
@@ -1710,3 +1711,4 @@ payload:
   - IP-ASN,403152
   - IP-ASN,403191
   - IP-ASN,403291
+  - IP-ASN,403360

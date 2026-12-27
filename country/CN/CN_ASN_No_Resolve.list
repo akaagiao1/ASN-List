@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:38:17
-# ASN: 5275
+# 最后更新： CST 2026-12-28 04:55:21
+# ASN: 5277
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3460,no-resolve
@@ -5202,6 +5202,7 @@ IP-ASN,212164,no-resolve
 IP-ASN,212237,no-resolve
 IP-ASN,212371,no-resolve
 IP-ASN,212532,no-resolve
+IP-ASN,212690,no-resolve
 IP-ASN,212793,no-resolve
 IP-ASN,212982,no-resolve
 IP-ASN,212985,no-resolve
@@ -5246,6 +5247,7 @@ IP-ASN,216100,no-resolve
 IP-ASN,216173,no-resolve
 IP-ASN,216224,no-resolve
 IP-ASN,216299,no-resolve
+IP-ASN,217694,no-resolve
 IP-ASN,217728,no-resolve
 IP-ASN,217748,no-resolve
 IP-ASN,217849,no-resolve

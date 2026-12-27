@@ -1,6 +1,6 @@
 # RU 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:38:26
-# ASN: 5139
+# 最后更新： CST 2026-12-28 04:55:31
+# ASN: 5141
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -2215,6 +2215,7 @@ payload:
   - IP-ASN,50859,no-resolve
   - IP-ASN,50860,no-resolve
   - IP-ASN,50863,no-resolve
+  - IP-ASN,50867,no-resolve
   - IP-ASN,50870,no-resolve
   - IP-ASN,50878,no-resolve
   - IP-ASN,50911,no-resolve
@@ -4434,6 +4435,7 @@ payload:
   - IP-ASN,208629,no-resolve
   - IP-ASN,208631,no-resolve
   - IP-ASN,208640,no-resolve
+  - IP-ASN,208649,no-resolve
   - IP-ASN,208657,no-resolve
   - IP-ASN,208677,no-resolve
   - IP-ASN,208701,no-resolve

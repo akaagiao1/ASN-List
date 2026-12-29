@@ -1,6 +1,6 @@
 # SE 的 ASN 信息
-# 最后更新： CST 2026-12-28 04:56:45
-# ASN: 688
+# 最后更新： CST 2026-12-29 09:01:02
+# ASN: 689
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -680,6 +680,7 @@ payload:
   - IP-ASN,216350,no-resolve
   - IP-ASN,216415,no-resolve
   - IP-ASN,217723,no-resolve
+  - IP-ASN,217774,no-resolve
   - IP-ASN,218146,no-resolve
   - IP-ASN,218187,no-resolve
   - IP-ASN,218371,no-resolve

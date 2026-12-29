@@ -1,6 +1,6 @@
 # IQ 的 ASN 信息
-# 最后更新： CST 2026-12-28 04:56:57
-# ASN: 151
+# 最后更新： CST 2026-12-29 09:01:33
+# ASN: 152
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,3194,no-resolve
@@ -83,6 +83,7 @@ IP-ASN,205049,no-resolve
 IP-ASN,205169,no-resolve
 IP-ASN,205254,no-resolve
 IP-ASN,205371,no-resolve
+IP-ASN,205407,no-resolve
 IP-ASN,205470,no-resolve
 IP-ASN,205800,no-resolve
 IP-ASN,205814,no-resolve

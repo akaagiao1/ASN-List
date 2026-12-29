@@ -1,6 +1,6 @@
 # PL 的 ASN 信息
-# 最后更新： CST 2026-12-28 04:56:18
-# ASN: 2204
+# 最后更新： CST 2026-12-29 09:00:30
+# ASN: 2205
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1887,no-resolve
@@ -2084,6 +2084,7 @@ IP-ASN,212261,no-resolve
 IP-ASN,212305,no-resolve
 IP-ASN,212327,no-resolve
 IP-ASN,212344,no-resolve
+IP-ASN,212402,no-resolve
 IP-ASN,212422,no-resolve
 IP-ASN,212454,no-resolve
 IP-ASN,212570,no-resolve

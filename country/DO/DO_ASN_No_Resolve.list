@@ -1,6 +1,6 @@
 # DO 的 ASN 信息
-# 最后更新： CST 2026-12-28 04:56:58
-# ASN: 209
+# 最后更新： CST 2026-12-29 09:01:37
+# ASN: 210
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,6400,no-resolve
@@ -212,3 +212,4 @@ IP-ASN,275062,no-resolve
 IP-ASN,275105,no-resolve
 IP-ASN,275108,no-resolve
 IP-ASN,275111,no-resolve
+IP-ASN,275131,no-resolve

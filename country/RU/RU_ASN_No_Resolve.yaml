@@ -1,6 +1,6 @@
 # RU 的 ASN 信息
-# 最后更新： CST 2026-12-28 04:55:31
-# ASN: 5141
+# 最后更新： CST 2026-12-29 08:59:42
+# ASN: 5145
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -2581,6 +2581,7 @@ payload:
   - IP-ASN,56886,no-resolve
   - IP-ASN,56888,no-resolve
   - IP-ASN,56889,no-resolve
+  - IP-ASN,56895,no-resolve
   - IP-ASN,56903,no-resolve
   - IP-ASN,56915,no-resolve
   - IP-ASN,56917,no-resolve
@@ -4211,6 +4212,7 @@ payload:
   - IP-ASN,206011,no-resolve
   - IP-ASN,206012,no-resolve
   - IP-ASN,206027,no-resolve
+  - IP-ASN,206039,no-resolve
   - IP-ASN,206054,no-resolve
   - IP-ASN,206061,no-resolve
   - IP-ASN,206066,no-resolve
@@ -5043,6 +5045,7 @@ payload:
   - IP-ASN,216379,no-resolve
   - IP-ASN,216423,no-resolve
   - IP-ASN,216460,no-resolve
+  - IP-ASN,217752,no-resolve
   - IP-ASN,217783,no-resolve
   - IP-ASN,217835,no-resolve
   - IP-ASN,217851,no-resolve
@@ -5107,6 +5110,7 @@ payload:
   - IP-ASN,218900,no-resolve
   - IP-ASN,218937,no-resolve
   - IP-ASN,218952,no-resolve
+  - IP-ASN,218962,no-resolve
   - IP-ASN,218988,no-resolve
   - IP-ASN,219021,no-resolve
   - IP-ASN,219044,no-resolve

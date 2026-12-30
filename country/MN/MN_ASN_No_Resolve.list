@@ -1,6 +1,6 @@
 # MN 的 ASN 信息
-# 最后更新： CST 2026-12-29 09:02:13
-# ASN: 52
+# 最后更新： CST 2026-12-31 06:26:46
+# ASN: 53
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,4850,no-resolve
@@ -35,6 +35,7 @@ IP-ASN,58726,no-resolve
 IP-ASN,63962,no-resolve
 IP-ASN,131240,no-resolve
 IP-ASN,133453,no-resolve
+IP-ASN,133531,no-resolve
 IP-ASN,133851,no-resolve
 IP-ASN,134074,no-resolve
 IP-ASN,134356,no-resolve

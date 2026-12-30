@@ -1,6 +1,6 @@
 # GB 的 ASN 信息
-# 最后更新： CST 2026-12-29 09:00:07
-# ASN: 2448
+# 最后更新： CST 2026-12-31 06:24:54
+# ASN: 2447
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -718,7 +718,6 @@ payload:
   - IP-ASN,49375,no-resolve
   - IP-ASN,49401,no-resolve
   - IP-ASN,49415,no-resolve
-  - IP-ASN,49418,no-resolve
   - IP-ASN,49425,no-resolve
   - IP-ASN,49438,no-resolve
   - IP-ASN,49440,no-resolve

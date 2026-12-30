@@ -1,6 +1,6 @@
 # EE 的 ASN 信息
-# 最后更新： CST 2026-12-29 09:01:33
-# ASN: 199
+# 最后更新： CST 2026-12-31 06:26:38
+# ASN: 200
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -182,6 +182,7 @@ payload:
   - IP-ASN,214639,no-resolve
   - IP-ASN,214647,no-resolve
   - IP-ASN,214693,no-resolve
+  - IP-ASN,214759,no-resolve
   - IP-ASN,214776,no-resolve
   - IP-ASN,214790,no-resolve
   - IP-ASN,214919,no-resolve

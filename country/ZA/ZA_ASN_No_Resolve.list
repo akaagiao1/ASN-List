@@ -1,6 +1,6 @@
 # ZA 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:26:15
-# ASN: 677
+# 最后更新： CST 2027-01-01 06:13:09
+# ASN: 678
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2018,no-resolve
@@ -668,6 +668,7 @@ IP-ASN,329705,no-resolve
 IP-ASN,329723,no-resolve
 IP-ASN,329734,no-resolve
 IP-ASN,329735,no-resolve
+IP-ASN,329748,no-resolve
 IP-ASN,329758,no-resolve
 IP-ASN,329759,no-resolve
 IP-ASN,329762,no-resolve

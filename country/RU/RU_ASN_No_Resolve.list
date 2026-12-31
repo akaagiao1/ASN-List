@@ -1,6 +1,6 @@
 # RU 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:24:28
-# ASN: 5145
+# 最后更新： CST 2027-01-01 06:12:00
+# ASN: 5148
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2148,no-resolve
@@ -5044,11 +5044,14 @@ IP-ASN,216377,no-resolve
 IP-ASN,216379,no-resolve
 IP-ASN,216423,no-resolve
 IP-ASN,216460,no-resolve
+IP-ASN,217696,no-resolve
+IP-ASN,217706,no-resolve
 IP-ASN,217752,no-resolve
 IP-ASN,217783,no-resolve
 IP-ASN,217835,no-resolve
 IP-ASN,217851,no-resolve
 IP-ASN,217854,no-resolve
+IP-ASN,217874,no-resolve
 IP-ASN,217882,no-resolve
 IP-ASN,217895,no-resolve
 IP-ASN,217942,no-resolve

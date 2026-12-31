@@ -1,6 +1,6 @@
 # AM 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:26:43
-# ASN: 141
+# 最后更新： CST 2027-01-01 06:13:23
+# ASN: 143
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,6682,no-resolve
@@ -47,6 +47,7 @@ IP-ASN,51493,no-resolve
 IP-ASN,51693,no-resolve
 IP-ASN,52160,no-resolve
 IP-ASN,56561,no-resolve
+IP-ASN,56802,no-resolve
 IP-ASN,56956,no-resolve
 IP-ASN,56974,no-resolve
 IP-ASN,57162,no-resolve
@@ -130,6 +131,7 @@ IP-ASN,215102,no-resolve
 IP-ASN,215416,no-resolve
 IP-ASN,215421,no-resolve
 IP-ASN,215501,no-resolve
+IP-ASN,215590,no-resolve
 IP-ASN,215644,no-resolve
 IP-ASN,215719,no-resolve
 IP-ASN,216058,no-resolve

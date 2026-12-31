@@ -1,10 +1,11 @@
 # RO 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:25:57
-# ASN: 951
+# 最后更新： CST 2027-01-01 06:12:58
+# ASN: 952
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,2541,no-resolve
 IP-ASN,2614,no-resolve
+IP-ASN,2876,no-resolve
 IP-ASN,3164,no-resolve
 IP-ASN,3210,no-resolve
 IP-ASN,3233,no-resolve

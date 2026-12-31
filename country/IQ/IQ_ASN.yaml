@@ -1,6 +1,6 @@
 # IQ 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:26:38
-# ASN: 152
+# 最后更新： CST 2027-01-01 06:13:20
+# ASN: 154
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -76,6 +76,7 @@ payload:
   - IP-ASN,203811
   - IP-ASN,203904
   - IP-ASN,203982
+  - IP-ASN,204149
   - IP-ASN,204152
   - IP-ASN,204249
   - IP-ASN,204473
@@ -90,6 +91,7 @@ payload:
   - IP-ASN,205814
   - IP-ASN,205889
   - IP-ASN,205906
+  - IP-ASN,206190
   - IP-ASN,206206
   - IP-ASN,206611
   - IP-ASN,206641

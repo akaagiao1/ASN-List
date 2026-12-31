@@ -1,6 +1,6 @@
 # US 的 ASN 信息
-# 最后更新： CST 2026-12-31 05:45:08
-# ASN: 19794
+# 最后更新： CST 2027-01-01 05:39:58
+# ASN: 19800
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -9074,6 +9074,7 @@ payload:
   - IP-ASN,32912,no-resolve
   - IP-ASN,32913,no-resolve
   - IP-ASN,32915,no-resolve
+  - IP-ASN,32916,no-resolve
   - IP-ASN,32917,no-resolve
   - IP-ASN,32920,no-resolve
   - IP-ASN,32922,no-resolve
@@ -13847,6 +13848,7 @@ payload:
   - IP-ASN,217908,no-resolve
   - IP-ASN,217918,no-resolve
   - IP-ASN,217955,no-resolve
+  - IP-ASN,217968,no-resolve
   - IP-ASN,218003,no-resolve
   - IP-ASN,218033,no-resolve
   - IP-ASN,218035,no-resolve
@@ -13957,6 +13959,7 @@ payload:
   - IP-ASN,393257,no-resolve
   - IP-ASN,393258,no-resolve
   - IP-ASN,393262,no-resolve
+  - IP-ASN,393265,no-resolve
   - IP-ASN,393267,no-resolve
   - IP-ASN,393268,no-resolve
   - IP-ASN,393272,no-resolve
@@ -16027,6 +16030,7 @@ payload:
   - IP-ASN,396563,no-resolve
   - IP-ASN,396566,no-resolve
   - IP-ASN,396567,no-resolve
+  - IP-ASN,396571,no-resolve
   - IP-ASN,396576,no-resolve
   - IP-ASN,396583,no-resolve
   - IP-ASN,396591,no-resolve
@@ -18999,6 +19003,7 @@ payload:
   - IP-ASN,401650,no-resolve
   - IP-ASN,401652,no-resolve
   - IP-ASN,401654,no-resolve
+  - IP-ASN,401655,no-resolve
   - IP-ASN,401656,no-resolve
   - IP-ASN,401657,no-resolve
   - IP-ASN,401659,no-resolve
@@ -19399,6 +19404,7 @@ payload:
   - IP-ASN,402363,no-resolve
   - IP-ASN,402365,no-resolve
   - IP-ASN,402368,no-resolve
+  - IP-ASN,402369,no-resolve
   - IP-ASN,402374,no-resolve
   - IP-ASN,402375,no-resolve
   - IP-ASN,402378,no-resolve

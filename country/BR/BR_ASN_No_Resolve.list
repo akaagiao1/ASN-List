@@ -1,6 +1,6 @@
 # BR 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:23:51
-# ASN: 8966
+# 最后更新： CST 2027-01-01 06:11:29
+# ASN: 8968
 # 由 Kwisma 制作，保留所有权利。
 
 IP-ASN,1251,no-resolve
@@ -1295,6 +1295,7 @@ IP-ASN,214657,no-resolve
 IP-ASN,214769,no-resolve
 IP-ASN,216089,no-resolve
 IP-ASN,216191,no-resolve
+IP-ASN,217693,no-resolve
 IP-ASN,217802,no-resolve
 IP-ASN,217852,no-resolve
 IP-ASN,218267,no-resolve
@@ -8760,6 +8761,7 @@ IP-ASN,275325,no-resolve
 IP-ASN,275326,no-resolve
 IP-ASN,275329,no-resolve
 IP-ASN,275330,no-resolve
+IP-ASN,275331,no-resolve
 IP-ASN,275333,no-resolve
 IP-ASN,275337,no-resolve
 IP-ASN,275339,no-resolve

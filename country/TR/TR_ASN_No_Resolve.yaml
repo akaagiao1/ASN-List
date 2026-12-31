@@ -1,6 +1,6 @@
 # TR 的 ASN 信息
-# 最后更新： CST 2026-12-31 06:26:10
-# ASN: 937
+# 最后更新： CST 2027-01-01 06:13:06
+# ASN: 938
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -877,6 +877,7 @@ payload:
   - IP-ASN,216389,no-resolve
   - IP-ASN,216422,no-resolve
   - IP-ASN,216436,no-resolve
+  - IP-ASN,217686,no-resolve
   - IP-ASN,217740,no-resolve
   - IP-ASN,217742,no-resolve
   - IP-ASN,217747,no-resolve
